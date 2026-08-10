@@ -18,3 +18,11 @@ No specialist, domain-randomized, RL, or appearance experiment is started.
 Current outcome: **NO-GO for sliding friction on the LIBERO-Spatial black-bowl
 rim grasp**. See the generated `physical_feasibility_report.md` in the output
 directory.
+
+Archived results:
+
+- [Full Phase A report](results/phase_a/physical_feasibility_report.md)
+- [Contact validation CSV](results/phase_a/contact_validation.csv)
+- [Scripted slip CSV](results/phase_a/scripted_slip.csv)
+- [Slip curves](results/phase_a/scripted_slip_curves.png)
+- [Machine-readable GO/NO-GO summary](results/phase_a/phase_a_summary.json)

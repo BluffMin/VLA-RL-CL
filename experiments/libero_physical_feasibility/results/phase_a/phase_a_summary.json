@@ -1,0 +1,67 @@
+{
+  "contact_friction_changed": true,
+  "object_table_unchanged": true,
+  "scripted_grasp_responds_to_friction": false,
+  "summary": [
+    {
+      "friction_scale": 1.0,
+      "max_relative_translation": 0.02029834785739424,
+      "max_relative_rotation": 0.24773592726184618,
+      "max_object_height": 1.1149529741717812,
+      "final_object_height": 1.1006126687638105,
+      "height_gain": 0.1423219310085181,
+      "gripper_object_contact_rows": 1428,
+      "object_table_contact_rows": 3139,
+      "actual_gripper_slide": 2.0,
+      "actual_table_slide": 0.95
+    },
+    {
+      "friction_scale": 0.7,
+      "max_relative_translation": 0.017946671134093654,
+      "max_relative_rotation": 0.2459484708018629,
+      "max_object_height": 1.1149527845515075,
+      "final_object_height": 1.103117007959691,
+      "height_gain": 0.14482627020439864,
+      "gripper_object_contact_rows": 1428,
+      "object_table_contact_rows": 3138,
+      "actual_gripper_slide": 1.4,
+      "actual_table_slide": 0.95
+    },
+    {
+      "friction_scale": 0.5,
+      "max_relative_translation": 0.020509277582553373,
+      "max_relative_rotation": 0.24628104558511668,
+      "max_object_height": 1.1149527067421752,
+      "final_object_height": 1.100082498187781,
+      "height_gain": 0.14179176043248864,
+      "gripper_object_contact_rows": 1429,
+      "object_table_contact_rows": 3138,
+      "actual_gripper_slide": 1.0,
+      "actual_table_slide": 0.95
+    },
+    {
+      "friction_scale": 0.4,
+      "max_relative_translation": 0.021049853263741664,
+      "max_relative_rotation": 0.24646535247037704,
+      "max_object_height": 1.1149526967621766,
+      "final_object_height": 1.0994473980673551,
+      "height_gain": 0.14115666031206275,
+      "gripper_object_contact_rows": 1429,
+      "object_table_contact_rows": 3138,
+      "actual_gripper_slide": 0.8,
+      "actual_table_slide": 0.95
+    },
+    {
+      "friction_scale": 0.2,
+      "max_relative_translation": 0.02310036417633083,
+      "max_relative_rotation": 0.2548794572675238,
+      "max_object_height": 1.1149491036806016,
+      "final_object_height": 1.0976976365554338,
+      "height_gain": 0.13940689880014145,
+      "gripper_object_contact_rows": 1430,
+      "object_table_contact_rows": 3134,
+      "actual_gripper_slide": 0.4,
+      "actual_table_slide": 0.95
+    }
+  ]
+}

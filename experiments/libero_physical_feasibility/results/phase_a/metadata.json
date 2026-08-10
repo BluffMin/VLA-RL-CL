@@ -1,0 +1,16 @@
+{
+  "experiment": "libero_physical_feasibility_phase_a",
+  "timestamp_utc": "2026-08-10T12:39:33+00:00",
+  "seed": 0,
+  "gpu": null,
+  "cuda_visible_devices": "",
+  "device": "cpu",
+  "git_commit": "07080606f5a0d75175acbfd26f67ac9898581ff4",
+  "git_dirty": false,
+  "benchmark": "LIBERO_SPATIAL",
+  "task_index": 0,
+  "task_language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+  "bddl": "/workspace/libero_reproduction/source/LIBERO/libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl",
+  "init_state_id": 0,
+  "target_object": "akita_black_bowl_1"
+}

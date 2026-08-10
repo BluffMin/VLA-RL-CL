@@ -1,0 +1,52 @@
+experiment: libero_physical_feasibility_phase_a
+seed: 0
+benchmark: LIBERO_SPATIAL
+task_index: 0
+init_state_id: 0
+paths:
+  libero_root: /workspace/libero_reproduction/source/LIBERO
+  libero_config: /workspace/libero_reproduction/config
+  output_dir: /semin/data/repro_outputs/libero_physical_feasibility/phase_a
+contact_pair:
+  enabled: true
+  target_object: akita_black_bowl_1
+  target_geom_prefix: akita_black_bowl_1_g
+  pads:
+  - gripper0_finger1_pad_collision
+  - gripper0_finger2_pad_collision
+  base_sliding: 2.0
+  base_torsional: 0.3
+  base_rolling: 0.1
+  condim: 3
+  solref:
+  - 0.0055
+  - 0.75
+  solimp:
+  - 0.949
+  - 0.974
+  - 0.001
+  - 0.5
+  - 2.0
+validation_scales:
+- 1.0
+- 0.7
+- 0.4
+- 0.2
+slip_scales:
+- 1.0
+- 0.5
+- 0.2
+scripted_grasp:
+  settle_steps: 20
+  approach_steps: 50
+  descend_steps: 50
+  close_steps: 50
+  lift_steps: 100
+  hold_steps: 100
+  approach_height: 0.15
+  lift_height: 0.22
+  grasp_offset:
+  - 0.0
+  - -0.04
+  - 0.032
+  position_gain: 20.0
