@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*.pth
+*.ckpt
+wandb/
+outputs/
+
+# Keep the small official result artifact even though model checkpoints are ignored.
+!experiments/**/results/result.pt

@@ -1,0 +1,13 @@
+--- robosuite/utils/binding_utils.py (robosuite 1.4.0)
++++ robosuite/utils/binding_utils.py (libero-paper environment)
+@@
+-    assert MUJOCO_EGL_DEVICE_ID.isdigit() and MUJOCO_EGL_DEVICE_ID in CUDA_VISIBLE_DEVICES, \
++    visible_devices = [device.strip() for device in CUDA_VISIBLE_DEVICES.split(",")]
++    assert MUJOCO_EGL_DEVICE_ID.isdigit() and (
++        MUJOCO_EGL_DEVICE_ID in visible_devices
++        or (len(visible_devices) == 1 and MUJOCO_EGL_DEVICE_ID == "0")
++    ), \
+         "MUJOCO_EGL_DEVICE_ID needs to be set to one of the device id specified in CUDA_VISIBLE_DEVICES"
+
+Reason: with CUDA_VISIBLE_DEVICES=3, EGL exposes that single GPU as local device 0.
+The upstream assertion only accepted the physical id, while MuJoCo EGL only accepted 0.

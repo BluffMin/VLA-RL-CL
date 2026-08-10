@@ -1,0 +1,332 @@
+diff --git a/libero/configs/config.yaml b/libero/configs/config.yaml
+index e1f084f..45fe4eb 100644
+--- a/libero/configs/config.yaml
++++ b/libero/configs/config.yaml
+@@ -22,3 +22,5 @@ task_embedding_one_hot_offset: 1
+ pretrain: false
+ pretrain_model_path: ""
+ benchmark_name: "LIBERO_SPATIAL"
++# Reproduction-only smoke-test limiter. null preserves the official 10-task run.
++max_tasks: null
+diff --git a/libero/configs/train/default.yaml b/libero/configs/train/default.yaml
+index a30c2f7..299466d 100644
+--- a/libero/configs/train/default.yaml
++++ b/libero/configs/train/default.yaml
+@@ -1,5 +1,7 @@
+ # training
+ n_epochs: 50
++# Reproduction-only smoke-test limiter. null consumes the complete DataLoader.
++max_batches: null
+ batch_size: 32
+ num_workers: 4
+ grad_clip: 100.
+diff --git a/libero/lifelong/algos/base.py b/libero/lifelong/algos/base.py
+index 90d1cff..847697c 100644
+--- a/libero/lifelong/algos/base.py
++++ b/libero/lifelong/algos/base.py
+@@ -11,6 +11,7 @@ from torch.utils.data import DataLoader, RandomSampler
+ from libero.lifelong.metric import *
+ from libero.lifelong.models import *
+ from libero.lifelong.utils import *
++from libero_repro_progress import bar, elapsed_text, plain_log, write
+ 
+ REGISTERED_ALGOS = {}
+ 
+@@ -142,7 +143,7 @@ class Sequential(nn.Module, metaclass=AlgoMeta):
+             batch_size=self.cfg.train.batch_size,
+             num_workers=self.cfg.train.num_workers,
+             sampler=RandomSampler(dataset),
+-            persistent_workers=True,
++            persistent_workers=self.cfg.train.num_workers > 0,
+         )
+ 
+         prev_success_rate = -1.0
+@@ -159,27 +160,67 @@ class Sequential(nn.Module, metaclass=AlgoMeta):
+         task_emb = benchmark.get_task_emb(task_id)
+ 
+         # start training
+-        for epoch in range(0, self.cfg.train.n_epochs + 1):
++        epoch_progress = bar(
++            range(0, self.cfg.train.n_epochs + 1),
++            total=self.cfg.train.n_epochs + 1,
++            desc=f"Task {task_id + 1}/{self.n_tasks}",
++            position=1,
++            leave=True,
++        )
++        for epoch in epoch_progress:
+ 
+             t0 = time.time()
+ 
+             if epoch > 0:  # update
+                 self.policy.train()
+                 training_loss = 0.0
+-                for (idx, data) in enumerate(train_dataloader):
++                batches = train_dataloader
++                if os.environ.get("LIBERO_BATCH_PROGRESS", "0") == "1":
++                    batches = bar(
++                        train_dataloader,
++                        total=len(train_dataloader),
++                        desc=f"Epoch {epoch} batches",
++                        position=2,
++                        leave=False,
++                    )
++                for (idx, data) in enumerate(batches):
+                     loss = self.observe(data)
+                     training_loss += loss
+-                training_loss /= len(train_dataloader)
++                    if (
++                        self.cfg.train.max_batches is not None
++                        and idx + 1 >= int(self.cfg.train.max_batches)
++                    ):
++                        break
++                training_loss /= idx + 1
+             else:  # just evaluate the zero-shot performance on 0-th epoch
+                 training_loss = 0.0
+                 for (idx, data) in enumerate(train_dataloader):
+                     loss = self.eval_observe(data)
+                     training_loss += loss
+-                training_loss /= len(train_dataloader)
++                    if (
++                        self.cfg.train.max_batches is not None
++                        and idx + 1 >= int(self.cfg.train.max_batches)
++                    ):
++                        break
++                training_loss /= idx + 1
+             t1 = time.time()
+ 
+-            print(
+-                f"[info] Epoch: {epoch:3d} | train loss: {training_loss:5.2f} | time: {(t1-t0)/60:4.2f}"
++            lr = self.optimizer.param_groups[0]["lr"]
++            epoch_progress.set_postfix(
++                loss=f"{training_loss:.4f}", lr=f"{lr:.2e}", elapsed=elapsed_text()
++            )
++            write(
++                f"[info] Task {task_id + 1}/{self.n_tasks} | Epoch {epoch}/{self.cfg.train.n_epochs} "
++                f"| loss={training_loss:.4f} | lr={lr:.3e} | elapsed={elapsed_text()}"
++            )
++            plain_log(
++                "epoch",
++                task=task_id + 1,
++                epoch=epoch,
++                total_epochs=self.cfg.train.n_epochs,
++                loss=f"{training_loss:.8f}",
++                lr=f"{lr:.8g}",
++                elapsed=elapsed_text(),
+             )
+ 
+             if epoch % self.cfg.eval.eval_every == 0:  # evaluate BC loss
+@@ -207,9 +248,21 @@ class Sequential(nn.Module, metaclass=AlgoMeta):
+                     task_str="",
+                 )
+                 successes.append(success_rate)
++                epoch_progress.set_postfix(
++                    loss=f"{training_loss:.4f}",
++                    lr=f"{lr:.2e}",
++                    SR=f"{success_rate:.3f}",
++                    elapsed=elapsed_text(),
++                )
+ 
+                 if prev_success_rate < success_rate:
+                     torch_save_model(self.policy, model_checkpoint_name, cfg=self.cfg)
++                    plain_log(
++                        "checkpoint_save",
++                        task=task_id + 1,
++                        epoch=epoch,
++                        path=model_checkpoint_name,
++                    )
+                     prev_success_rate = success_rate
+                     idx_at_best_succ = len(losses) - 1
+ 
+diff --git a/libero/lifelong/main.py b/libero/lifelong/main.py
+index 7ea8685..24d5845 100644
+--- a/libero/lifelong/main.py
++++ b/libero/lifelong/main.py
+@@ -32,6 +32,7 @@ from libero.lifelong.utils import (
+     create_experiment_dir,
+     get_task_embs,
+ )
++from libero_repro_progress import bar, elapsed_text, plain_log, write
+ 
+ 
+ @hydra.main(config_path="../configs", config_name="config", version_base=None)
+@@ -60,6 +61,8 @@ def main(hydra_cfg):
+ 
+     benchmark = get_benchmark(cfg.benchmark_name)(cfg.data.task_order_index)
+     n_manip_tasks = benchmark.n_tasks
++    if cfg.max_tasks is not None:
++        n_manip_tasks = min(n_manip_tasks, int(cfg.max_tasks))
+ 
+     # prepare datasets from the benchmark
+     manip_datasets = []
+@@ -211,8 +214,12 @@ def main(hydra_cfg):
+ 
+             torch.save(result_summary, os.path.join(cfg.experiment_dir, f"result.pt"))
+     else:
+-        for i in range(n_tasks):
+-            print(f"[info] start training on task {i}")
++        run_started = time.time()
++        task_progress = bar(range(n_tasks), total=n_tasks, desc="Tasks", position=0)
++        for i in task_progress:
++            task_progress.set_description(f"{benchmark.name} | Task {i + 1}/{n_tasks}")
++            write(f"[info] start training on task {i + 1}/{n_tasks}")
++            plain_log("task_start", task=i + 1, total_tasks=n_tasks)
+             algo.train()
+ 
+             t0 = time.time()
+@@ -259,8 +266,30 @@ def main(hydra_cfg):
+                 torch.save(
+                     result_summary, os.path.join(cfg.experiment_dir, f"result.pt")
+                 )
++                plain_log(
++                    "checkpoint_save",
++                    task=i + 1,
++                    path=os.path.join(cfg.experiment_dir, "result.pt"),
++                )
++                summary = (
++                    f"[Task {i + 1}/{n_tasks} completed]\n"
++                    f"Training time : {elapsed_text(t1 - t0)}\n"
++                    f"Evaluation    : {elapsed_text(t3 - t1)}\n"
++                    f"Success Rate  : {float(S[-1]):.3f}\n"
++                    f"Elapsed total : {elapsed_text(time.time() - run_started)}"
++                )
++                write(summary)
++                plain_log(
++                    "task_complete",
++                    task=i + 1,
++                    training_seconds=f"{t1-t0:.3f}",
++                    evaluation_seconds=f"{t3-t1:.3f}",
++                    success_rate=f"{float(S[-1]):.6f}",
++                    elapsed_seconds=f"{time.time()-run_started:.3f}",
++                )
+ 
+-    print("[info] finished learning\n")
++    write(f"[info] finished learning | elapsed={elapsed_text()}")
++    plain_log("run_complete", elapsed=elapsed_text())
+     if cfg.use_wandb:
+         wandb.finish()
+ 
+diff --git a/libero/lifelong/metric.py b/libero/lifelong/metric.py
+index 9777577..8ccf8ca 100644
+--- a/libero/lifelong/metric.py
++++ b/libero/lifelong/metric.py
+@@ -14,6 +14,7 @@ from libero.libero.envs import OffScreenRenderEnv, SubprocVectorEnv, DummyVector
+ from libero.libero.utils.time_utils import Timer
+ from libero.libero.utils.video_utils import VideoWriter
+ from libero.lifelong.utils import *
++from libero_repro_progress import bar, elapsed_text, plain_log, write
+ 
+ 
+ def raw_obs_to_tensor_obs(obs, task_emb, cfg):
+@@ -58,6 +59,7 @@ def evaluate_one_task_success(
+                 evaluation, mainly for visualization and debugging purpose
+     task_str:   the key to access sim_states dictionary
+     """
++    plain_log("evaluation_start", task=task_id + 1, episodes=cfg.eval.n_eval)
+     with Timer() as t:
+         if cfg.lifelong.algo == "PackNet":  # need preprocess weights for PackNet
+             algo = algo.get_eval_algo(task_id)
+@@ -106,16 +108,35 @@ def evaluate_one_task_success(
+         )
+         init_states = torch.load(init_states_path)
+         num_success = 0
++        completed = 0
++        eval_progress = bar(
++            total=cfg.eval.n_eval,
++            desc=f"Eval Task {task_id + 1}",
++            position=2,
++            leave=True,
++        )
+         for i in range(eval_loop_num):
+             env.reset()
+             indices = np.arange(i * env_num, (i + 1) * env_num) % init_states.shape[0]
+             init_states_ = init_states[indices]
+ 
+             dones = [False] * env_num
++            reported = [False] * env_num
+             steps = 0
+             algo.reset()
+             obs = env.set_init_state(init_states_)
+ 
++            step_progress = None
++            if os.environ.get("LIBERO_ROLLOUT_STEP_PROGRESS", "0") == "1":
++                first_episode = i * env_num + 1
++                last_episode = min((i + 1) * env_num, cfg.eval.n_eval)
++                step_progress = bar(
++                    total=cfg.eval.max_steps,
++                    desc=f"Rollout episodes {first_episode}-{last_episode}",
++                    position=3,
++                    leave=False,
++                )
++
+             # dummy actions [env_num, 7] all zeros for initial physics simulation
+             dummy = np.zeros((env_num, 7))
+             for _ in range(5):
+@@ -134,6 +155,13 @@ def evaluate_one_task_success(
+                 actions = algo.policy.get_action(data)
+ 
+                 obs, reward, done, info = env.step(actions)
++                if step_progress is not None:
++                    step_progress.update(1)
++                    step_progress.set_postfix(
++                        success=num_success,
++                        active=sum(not value for value in dones),
++                        elapsed=elapsed_text(),
++                    )
+ 
+                 # record the sim states for replay purpose
+                 if task_str != "":
+@@ -145,19 +173,51 @@ def evaluate_one_task_success(
+                 # check whether succeed
+                 for k in range(env_num):
+                     dones[k] = dones[k] or done[k]
++                    valid = i * env_num + k < cfg.eval.n_eval
++                    if valid and dones[k] and not reported[k]:
++                        reported[k] = True
++                        num_success += 1
++                        completed += 1
++                        eval_progress.update(1)
++                        eval_progress.set_postfix(
++                            success=num_success,
++                            SR=f"{num_success / completed:.3f}",
++                            elapsed=elapsed_text(),
++                        )
+ 
+                 if all(dones):
+                     break
+ 
++            if step_progress is not None:
++                step_progress.close()
++
+             # a new form of success record
+             for k in range(env_num):
+-                if i * env_num + k < cfg.eval.n_eval:
+-                    num_success += int(dones[k])
++                if i * env_num + k < cfg.eval.n_eval and not reported[k]:
++                    completed += 1
++                    eval_progress.update(1)
++                    eval_progress.set_postfix(
++                        success=num_success,
++                        SR=f"{num_success / completed:.3f}",
++                        elapsed=elapsed_text(),
++                    )
+ 
+         success_rate = num_success / cfg.eval.n_eval
++        eval_progress.close()
+         env.close()
+         gc.collect()
+-    print(f"[info] evaluate task {task_id} takes {t.get_elapsed_time():.1f} seconds")
++    write(
++        f"[info] Evaluation Task {task_id + 1}: {cfg.eval.n_eval}/{cfg.eval.n_eval} episodes "
++        f"| success={num_success} | SR={success_rate:.3f} | elapsed={elapsed_text()}"
++    )
++    plain_log(
++        "evaluation_success",
++        task=task_id + 1,
++        episodes=cfg.eval.n_eval,
++        successes=num_success,
++        success_rate=f"{success_rate:.6f}",
++        seconds=f"{t.get_elapsed_time():.3f}",
++    )
+     return success_rate
+ 
+ 

@@ -1,0 +1,919 @@
+2026-08-07T07:13:05+00:00 event=task_start task=1 total_tasks=10
+2026-08-07T07:13:57+00:00 event=epoch task=1 epoch=0 total_epochs=50 loss=5.66917758 lr=0.0001 elapsed=00:01:03
+2026-08-07T07:13:57+00:00 event=evaluation_start task=1 episodes=20
+2026-08-07T07:19:45+00:00 event=evaluation_success task=1 episodes=20 successes=0 success_rate=0.000000 seconds=348.247
+2026-08-07T07:19:45+00:00 event=checkpoint_save task=1 epoch=0 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_001/task0_model.pth
+2026-08-07T07:20:58+00:00 event=epoch task=1 epoch=1 total_epochs=50 loss=-1.08343989 lr=0.0001 elapsed=00:08:04
+2026-08-07T07:22:10+00:00 event=epoch task=1 epoch=2 total_epochs=50 loss=-7.11467215 lr=9.9911203e-05 elapsed=00:09:17
+2026-08-07T07:23:23+00:00 event=epoch task=1 epoch=3 total_epochs=50 loss=-11.96755429 lr=9.9645162e-05 elapsed=00:10:29
+2026-08-07T07:37:24+00:00 event=task_start task=1 total_tasks=10
+2026-08-07T07:38:16+00:00 event=epoch task=1 epoch=0 total_epochs=50 loss=5.66917758 lr=0.0001 elapsed=00:01:04
+2026-08-07T07:38:16+00:00 event=evaluation_start task=1 episodes=20
+2026-08-07T07:42:03+00:00 event=task_start task=1 total_tasks=10
+2026-08-07T08:21:19+00:00 event=task_start task=1 total_tasks=10
+2026-08-07T08:22:15+00:00 event=epoch task=1 epoch=0 total_epochs=50 loss=5.66917758 lr=0.0001 elapsed=00:01:08
+2026-08-07T08:22:15+00:00 event=evaluation_start task=1 episodes=20
+2026-08-07T08:28:00+00:00 event=evaluation_success task=1 episodes=20 successes=0 success_rate=0.000000 seconds=344.631
+2026-08-07T08:28:00+00:00 event=checkpoint_save task=1 epoch=0 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task0_model.pth
+2026-08-07T08:29:14+00:00 event=epoch task=1 epoch=1 total_epochs=50 loss=-1.08343989 lr=0.0001 elapsed=00:08:06
+2026-08-07T08:30:27+00:00 event=epoch task=1 epoch=2 total_epochs=50 loss=-7.11467215 lr=9.9911203e-05 elapsed=00:09:20
+2026-08-07T08:31:41+00:00 event=epoch task=1 epoch=3 total_epochs=50 loss=-11.96755429 lr=9.9645162e-05 elapsed=00:10:33
+2026-08-07T08:32:54+00:00 event=epoch task=1 epoch=4 total_epochs=50 loss=-12.70508815 lr=9.9202926e-05 elapsed=00:11:46
+2026-08-07T08:34:07+00:00 event=epoch task=1 epoch=5 total_epochs=50 loss=-13.15251068 lr=9.8586242e-05 elapsed=00:12:59
+2026-08-07T08:34:07+00:00 event=evaluation_start task=1 episodes=20
+2026-08-07T08:40:12+00:00 event=evaluation_success task=1 episodes=20 successes=1 success_rate=0.050000 seconds=365.115
+2026-08-07T08:40:12+00:00 event=checkpoint_save task=1 epoch=5 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task0_model.pth
+2026-08-07T08:41:26+00:00 event=epoch task=1 epoch=6 total_epochs=50 loss=-13.57421538 lr=9.7797543e-05 elapsed=00:20:19
+2026-08-07T08:42:40+00:00 event=epoch task=1 epoch=7 total_epochs=50 loss=-13.78385541 lr=9.6839942e-05 elapsed=00:21:33
+2026-08-07T08:43:55+00:00 event=epoch task=1 epoch=8 total_epochs=50 loss=-14.06418530 lr=9.5717217e-05 elapsed=00:22:48
+2026-08-07T08:45:10+00:00 event=epoch task=1 epoch=9 total_epochs=50 loss=-14.33498452 lr=9.4433801e-05 elapsed=00:24:03
+2026-08-07T08:46:25+00:00 event=epoch task=1 epoch=10 total_epochs=50 loss=-14.61473268 lr=9.2994757e-05 elapsed=00:25:17
+2026-08-07T08:46:25+00:00 event=evaluation_start task=1 episodes=20
+2026-08-07T08:52:11+00:00 event=evaluation_success task=1 episodes=20 successes=2 success_rate=0.100000 seconds=346.103
+2026-08-07T08:52:11+00:00 event=checkpoint_save task=1 epoch=10 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task0_model.pth
+2026-08-07T08:53:25+00:00 event=epoch task=1 epoch=11 total_epochs=50 loss=-14.78296796 lr=9.1405765e-05 elapsed=00:32:18
+2026-08-07T08:54:39+00:00 event=epoch task=1 epoch=12 total_epochs=50 loss=-14.96243707 lr=8.9673096e-05 elapsed=00:33:32
+2026-08-07T08:55:53+00:00 event=epoch task=1 epoch=13 total_epochs=50 loss=-15.16410047 lr=8.7803588e-05 elapsed=00:34:45
+2026-08-07T08:57:07+00:00 event=epoch task=1 epoch=14 total_epochs=50 loss=-15.39380123 lr=8.580462e-05 elapsed=00:35:59
+2026-08-07T08:58:21+00:00 event=epoch task=1 epoch=15 total_epochs=50 loss=-15.60429292 lr=8.368408e-05 elapsed=00:37:13
+2026-08-07T08:58:21+00:00 event=evaluation_start task=1 episodes=20
+2026-08-07T09:04:10+00:00 event=evaluation_success task=1 episodes=20 successes=10 success_rate=0.500000 seconds=349.183
+2026-08-07T09:04:10+00:00 event=checkpoint_save task=1 epoch=15 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task0_model.pth
+2026-08-07T09:05:24+00:00 event=epoch task=1 epoch=16 total_epochs=50 loss=-15.74691147 lr=8.1450336e-05 elapsed=00:44:16
+2026-08-07T09:06:37+00:00 event=epoch task=1 epoch=17 total_epochs=50 loss=-15.94205588 lr=7.9112206e-05 elapsed=00:45:30
+2026-08-07T09:07:51+00:00 event=epoch task=1 epoch=18 total_epochs=50 loss=-16.03688420 lr=7.6678915e-05 elapsed=00:46:44
+2026-08-07T09:09:05+00:00 event=epoch task=1 epoch=19 total_epochs=50 loss=-16.27964800 lr=7.4160068e-05 elapsed=00:47:58
+2026-08-07T09:10:19+00:00 event=epoch task=1 epoch=20 total_epochs=50 loss=-16.41898110 lr=7.1565605e-05 elapsed=00:49:12
+2026-08-07T09:10:19+00:00 event=evaluation_start task=1 episodes=20
+2026-08-07T09:16:15+00:00 event=evaluation_success task=1 episodes=20 successes=10 success_rate=0.500000 seconds=356.183
+2026-08-07T09:17:30+00:00 event=epoch task=1 epoch=21 total_epochs=50 loss=-16.57972988 lr=6.8905765e-05 elapsed=00:56:22
+2026-08-07T09:18:44+00:00 event=epoch task=1 epoch=22 total_epochs=50 loss=-16.74545352 lr=6.6191045e-05 elapsed=00:57:36
+2026-08-07T09:19:58+00:00 event=epoch task=1 epoch=23 total_epochs=50 loss=-16.91553776 lr=6.3432159e-05 elapsed=00:58:50
+2026-08-07T09:21:12+00:00 event=epoch task=1 epoch=24 total_epochs=50 loss=-17.01753114 lr=6.0639996e-05 elapsed=01:00:04
+2026-08-07T09:22:26+00:00 event=epoch task=1 epoch=25 total_epochs=50 loss=-17.12957935 lr=5.7825573e-05 elapsed=01:01:18
+2026-08-07T09:22:26+00:00 event=evaluation_start task=1 episodes=20
+2026-08-07T09:28:27+00:00 event=evaluation_success task=1 episodes=20 successes=11 success_rate=0.550000 seconds=360.846
+2026-08-07T09:28:27+00:00 event=checkpoint_save task=1 epoch=25 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task0_model.pth
+2026-08-07T09:29:42+00:00 event=epoch task=1 epoch=26 total_epochs=50 loss=-17.30946784 lr=5.5e-05 elapsed=01:08:34
+2026-08-07T09:30:56+00:00 event=epoch task=1 epoch=27 total_epochs=50 loss=-17.47801442 lr=5.2174427e-05 elapsed=01:09:49
+2026-08-07T09:32:11+00:00 event=epoch task=1 epoch=28 total_epochs=50 loss=-17.58259062 lr=4.9360004e-05 elapsed=01:11:03
+2026-08-07T09:33:26+00:00 event=epoch task=1 epoch=29 total_epochs=50 loss=-17.74155985 lr=4.6567841e-05 elapsed=01:12:18
+2026-08-07T09:34:40+00:00 event=epoch task=1 epoch=30 total_epochs=50 loss=-17.86422992 lr=4.3808955e-05 elapsed=01:13:32
+2026-08-07T09:34:40+00:00 event=evaluation_start task=1 episodes=20
+2026-08-07T09:40:34+00:00 event=evaluation_success task=1 episodes=20 successes=13 success_rate=0.650000 seconds=354.404
+2026-08-07T09:40:34+00:00 event=checkpoint_save task=1 epoch=30 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task0_model.pth
+2026-08-07T09:41:48+00:00 event=epoch task=1 epoch=31 total_epochs=50 loss=-18.04116387 lr=4.1094235e-05 elapsed=01:20:41
+2026-08-07T09:43:02+00:00 event=epoch task=1 epoch=32 total_epochs=50 loss=-18.15884407 lr=3.8434395e-05 elapsed=01:21:55
+2026-08-07T09:44:16+00:00 event=epoch task=1 epoch=33 total_epochs=50 loss=-18.28722476 lr=3.5839932e-05 elapsed=01:23:09
+2026-08-07T09:45:31+00:00 event=epoch task=1 epoch=34 total_epochs=50 loss=-18.36073524 lr=3.3321085e-05 elapsed=01:24:24
+2026-08-07T09:46:47+00:00 event=epoch task=1 epoch=35 total_epochs=50 loss=-18.50002282 lr=3.0887794e-05 elapsed=01:25:39
+2026-08-07T09:46:47+00:00 event=evaluation_start task=1 episodes=20
+2026-08-07T09:52:42+00:00 event=evaluation_success task=1 episodes=20 successes=16 success_rate=0.800000 seconds=355.033
+2026-08-07T09:52:42+00:00 event=checkpoint_save task=1 epoch=35 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task0_model.pth
+2026-08-07T09:53:57+00:00 event=epoch task=1 epoch=36 total_epochs=50 loss=-18.58271611 lr=2.8549664e-05 elapsed=01:32:49
+2026-08-07T09:55:12+00:00 event=epoch task=1 epoch=37 total_epochs=50 loss=-18.72048452 lr=2.631592e-05 elapsed=01:34:04
+2026-08-07T09:56:27+00:00 event=epoch task=1 epoch=38 total_epochs=50 loss=-18.81870950 lr=2.419538e-05 elapsed=01:35:19
+2026-08-07T09:57:42+00:00 event=epoch task=1 epoch=39 total_epochs=50 loss=-18.94041407 lr=2.2196412e-05 elapsed=01:36:34
+2026-08-07T09:58:56+00:00 event=epoch task=1 epoch=40 total_epochs=50 loss=-18.98851702 lr=2.0326904e-05 elapsed=01:37:49
+2026-08-07T09:58:56+00:00 event=evaluation_start task=1 episodes=20
+2026-08-07T10:04:52+00:00 event=evaluation_success task=1 episodes=20 successes=15 success_rate=0.750000 seconds=355.781
+2026-08-07T10:06:07+00:00 event=epoch task=1 epoch=41 total_epochs=50 loss=-19.07352031 lr=1.8594235e-05 elapsed=01:44:59
+2026-08-07T10:07:21+00:00 event=epoch task=1 epoch=42 total_epochs=50 loss=-19.13663864 lr=1.7005243e-05 elapsed=01:46:14
+2026-08-07T10:08:36+00:00 event=epoch task=1 epoch=43 total_epochs=50 loss=-19.20100933 lr=1.5566199e-05 elapsed=01:47:28
+2026-08-07T10:09:50+00:00 event=epoch task=1 epoch=44 total_epochs=50 loss=-19.26717205 lr=1.4282783e-05 elapsed=01:48:43
+2026-08-07T10:11:05+00:00 event=epoch task=1 epoch=45 total_epochs=50 loss=-19.32611875 lr=1.3160058e-05 elapsed=01:49:57
+2026-08-07T10:11:05+00:00 event=evaluation_start task=1 episodes=20
+2026-08-07T10:16:59+00:00 event=evaluation_success task=1 episodes=20 successes=14 success_rate=0.700000 seconds=353.852
+2026-08-07T10:18:14+00:00 event=epoch task=1 epoch=46 total_epochs=50 loss=-19.37565717 lr=1.2202457e-05 elapsed=01:57:06
+2026-08-07T10:19:29+00:00 event=epoch task=1 epoch=47 total_epochs=50 loss=-19.41355129 lr=1.1413758e-05 elapsed=01:58:21
+2026-08-07T10:20:43+00:00 event=epoch task=1 epoch=48 total_epochs=50 loss=-19.45399607 lr=1.0797074e-05 elapsed=01:59:36
+2026-08-07T10:21:58+00:00 event=epoch task=1 epoch=49 total_epochs=50 loss=-19.47974407 lr=1.0354838e-05 elapsed=02:00:50
+2026-08-07T10:23:13+00:00 event=epoch task=1 epoch=50 total_epochs=50 loss=-19.52987237 lr=1.0088797e-05 elapsed=02:02:05
+2026-08-07T10:23:13+00:00 event=evaluation_start task=1 episodes=20
+2026-08-07T10:29:13+00:00 event=evaluation_success task=1 episodes=20 successes=12 success_rate=0.600000 seconds=360.369
+2026-08-07T10:29:59+00:00 event=evaluation_start task=1 episodes=20
+2026-08-07T10:35:59+00:00 event=evaluation_success task=1 episodes=20 successes=16 success_rate=0.800000 seconds=359.775
+2026-08-07T10:35:59+00:00 event=checkpoint_save task=1 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/result.pt
+2026-08-07T10:35:59+00:00 event=task_complete task=1 training_seconds=7673.786 evaluation_seconds=405.726 success_rate=0.800000 elapsed_seconds=8079.514
+2026-08-07T10:35:59+00:00 event=task_start task=2 total_tasks=10
+2026-08-07T10:37:10+00:00 event=epoch task=2 epoch=0 total_epochs=50 loss=11.88993949 lr=0.0001 elapsed=02:16:03
+2026-08-07T10:37:10+00:00 event=evaluation_start task=2 episodes=20
+2026-08-07T10:42:49+00:00 event=evaluation_success task=2 episodes=20 successes=0 success_rate=0.000000 seconds=338.821
+2026-08-07T10:42:49+00:00 event=checkpoint_save task=2 epoch=0 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task1_model.pth
+2026-08-07T10:44:28+00:00 event=epoch task=2 epoch=1 total_epochs=50 loss=-14.39967385 lr=0.0001 elapsed=02:23:20
+2026-08-07T10:46:07+00:00 event=epoch task=2 epoch=2 total_epochs=50 loss=-15.71817950 lr=9.9911203e-05 elapsed=02:24:59
+2026-08-07T10:47:45+00:00 event=epoch task=2 epoch=3 total_epochs=50 loss=-16.13594646 lr=9.9645162e-05 elapsed=02:26:38
+2026-08-07T10:49:24+00:00 event=epoch task=2 epoch=4 total_epochs=50 loss=-16.43377966 lr=9.9202926e-05 elapsed=02:28:16
+2026-08-07T10:51:02+00:00 event=epoch task=2 epoch=5 total_epochs=50 loss=-16.70569122 lr=9.8586242e-05 elapsed=02:29:55
+2026-08-07T10:51:02+00:00 event=evaluation_start task=2 episodes=20
+2026-08-07T10:56:57+00:00 event=evaluation_success task=2 episodes=20 successes=13 success_rate=0.650000 seconds=355.175
+2026-08-07T10:56:58+00:00 event=checkpoint_save task=2 epoch=5 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task1_model.pth
+2026-08-07T10:58:36+00:00 event=epoch task=2 epoch=6 total_epochs=50 loss=-16.94538642 lr=9.7797543e-05 elapsed=02:37:28
+2026-08-07T11:00:15+00:00 event=epoch task=2 epoch=7 total_epochs=50 loss=-17.12395244 lr=9.6839942e-05 elapsed=02:39:07
+2026-08-07T11:01:53+00:00 event=epoch task=2 epoch=8 total_epochs=50 loss=-17.40539668 lr=9.5717217e-05 elapsed=02:40:45
+2026-08-07T11:03:31+00:00 event=epoch task=2 epoch=9 total_epochs=50 loss=-17.49639186 lr=9.4433801e-05 elapsed=02:42:24
+2026-08-07T11:05:10+00:00 event=epoch task=2 epoch=10 total_epochs=50 loss=-17.79144597 lr=9.2994757e-05 elapsed=02:44:02
+2026-08-07T11:05:10+00:00 event=evaluation_start task=2 episodes=20
+2026-08-07T11:11:01+00:00 event=evaluation_success task=2 episodes=20 successes=15 success_rate=0.750000 seconds=351.347
+2026-08-07T11:11:01+00:00 event=checkpoint_save task=2 epoch=10 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task1_model.pth
+2026-08-07T11:12:41+00:00 event=epoch task=2 epoch=11 total_epochs=50 loss=-17.94737272 lr=9.1405765e-05 elapsed=02:51:33
+2026-08-07T11:14:20+00:00 event=epoch task=2 epoch=12 total_epochs=50 loss=-18.20326442 lr=8.9673096e-05 elapsed=02:53:12
+2026-08-07T11:16:00+00:00 event=epoch task=2 epoch=13 total_epochs=50 loss=-18.32836877 lr=8.7803588e-05 elapsed=02:54:52
+2026-08-07T11:17:38+00:00 event=epoch task=2 epoch=14 total_epochs=50 loss=-18.57050142 lr=8.580462e-05 elapsed=02:56:31
+2026-08-07T11:19:17+00:00 event=epoch task=2 epoch=15 total_epochs=50 loss=-18.76947645 lr=8.368408e-05 elapsed=02:58:10
+2026-08-07T11:19:17+00:00 event=evaluation_start task=2 episodes=20
+2026-08-07T11:25:14+00:00 event=evaluation_success task=2 episodes=20 successes=16 success_rate=0.800000 seconds=357.102
+2026-08-07T11:25:14+00:00 event=checkpoint_save task=2 epoch=15 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task1_model.pth
+2026-08-07T11:26:54+00:00 event=epoch task=2 epoch=16 total_epochs=50 loss=-19.01154460 lr=8.1450336e-05 elapsed=03:05:46
+2026-08-07T11:28:33+00:00 event=epoch task=2 epoch=17 total_epochs=50 loss=-19.10971025 lr=7.9112206e-05 elapsed=03:07:26
+2026-08-07T11:30:12+00:00 event=epoch task=2 epoch=18 total_epochs=50 loss=-19.20990765 lr=7.6678915e-05 elapsed=03:09:05
+2026-08-07T11:31:52+00:00 event=epoch task=2 epoch=19 total_epochs=50 loss=-19.59288853 lr=7.4160068e-05 elapsed=03:10:44
+2026-08-07T11:33:30+00:00 event=epoch task=2 epoch=20 total_epochs=50 loss=-19.71657837 lr=7.1565605e-05 elapsed=03:12:22
+2026-08-07T11:33:30+00:00 event=evaluation_start task=2 episodes=20
+2026-08-07T11:39:32+00:00 event=evaluation_success task=2 episodes=20 successes=14 success_rate=0.700000 seconds=362.163
+2026-08-07T11:41:12+00:00 event=epoch task=2 epoch=21 total_epochs=50 loss=-19.93597094 lr=6.8905765e-05 elapsed=03:20:05
+2026-08-07T11:42:52+00:00 event=epoch task=2 epoch=22 total_epochs=50 loss=-20.09919526 lr=6.6191045e-05 elapsed=03:21:45
+2026-08-07T11:44:32+00:00 event=epoch task=2 epoch=23 total_epochs=50 loss=-20.26764711 lr=6.3432159e-05 elapsed=03:23:25
+2026-08-07T11:46:12+00:00 event=epoch task=2 epoch=24 total_epochs=50 loss=-20.40940412 lr=6.0639996e-05 elapsed=03:25:05
+2026-08-07T11:47:52+00:00 event=epoch task=2 epoch=25 total_epochs=50 loss=-20.55738752 lr=5.7825573e-05 elapsed=03:26:45
+2026-08-07T11:47:52+00:00 event=evaluation_start task=2 episodes=20
+2026-08-07T11:53:49+00:00 event=evaluation_success task=2 episodes=20 successes=15 success_rate=0.750000 seconds=356.500
+2026-08-07T11:55:27+00:00 event=epoch task=2 epoch=26 total_epochs=50 loss=-20.76924973 lr=5.5e-05 elapsed=03:34:20
+2026-08-07T11:57:06+00:00 event=epoch task=2 epoch=27 total_epochs=50 loss=-20.84980714 lr=5.2174427e-05 elapsed=03:35:58
+2026-08-07T11:58:44+00:00 event=epoch task=2 epoch=28 total_epochs=50 loss=-21.05439199 lr=4.9360004e-05 elapsed=03:37:36
+2026-08-07T12:00:22+00:00 event=epoch task=2 epoch=29 total_epochs=50 loss=-21.24762598 lr=4.6567841e-05 elapsed=03:39:15
+2026-08-07T12:02:01+00:00 event=epoch task=2 epoch=30 total_epochs=50 loss=-21.35992412 lr=4.3808955e-05 elapsed=03:40:53
+2026-08-07T12:02:01+00:00 event=evaluation_start task=2 episodes=20
+2026-08-07T12:08:12+00:00 event=evaluation_success task=2 episodes=20 successes=14 success_rate=0.700000 seconds=371.006
+2026-08-07T12:09:53+00:00 event=epoch task=2 epoch=31 total_epochs=50 loss=-21.48901045 lr=4.1094235e-05 elapsed=03:48:45
+2026-08-07T12:11:33+00:00 event=epoch task=2 epoch=32 total_epochs=50 loss=-21.63634054 lr=3.8434395e-05 elapsed=03:50:25
+2026-08-07T12:13:13+00:00 event=epoch task=2 epoch=33 total_epochs=50 loss=-21.78440262 lr=3.5839932e-05 elapsed=03:52:05
+2026-08-07T12:14:52+00:00 event=epoch task=2 epoch=34 total_epochs=50 loss=-21.87597879 lr=3.3321085e-05 elapsed=03:53:45
+2026-08-07T12:16:32+00:00 event=epoch task=2 epoch=35 total_epochs=50 loss=-22.05828991 lr=3.0887794e-05 elapsed=03:55:25
+2026-08-07T12:16:32+00:00 event=evaluation_start task=2 episodes=20
+2026-08-07T12:22:49+00:00 event=evaluation_success task=2 episodes=20 successes=13 success_rate=0.650000 seconds=377.103
+2026-08-07T12:24:29+00:00 event=epoch task=2 epoch=36 total_epochs=50 loss=-22.13405873 lr=2.8549664e-05 elapsed=04:03:22
+2026-08-07T12:26:09+00:00 event=epoch task=2 epoch=37 total_epochs=50 loss=-22.28245701 lr=2.631592e-05 elapsed=04:05:01
+2026-08-07T12:27:48+00:00 event=epoch task=2 epoch=38 total_epochs=50 loss=-22.36294440 lr=2.419538e-05 elapsed=04:06:40
+2026-08-07T12:29:27+00:00 event=epoch task=2 epoch=39 total_epochs=50 loss=-22.44996260 lr=2.2196412e-05 elapsed=04:08:19
+2026-08-07T12:31:06+00:00 event=epoch task=2 epoch=40 total_epochs=50 loss=-22.57879450 lr=2.0326904e-05 elapsed=04:09:58
+2026-08-07T12:31:06+00:00 event=evaluation_start task=2 episodes=20
+2026-08-07T12:37:19+00:00 event=evaluation_success task=2 episodes=20 successes=15 success_rate=0.750000 seconds=373.250
+2026-08-07T12:38:58+00:00 event=epoch task=2 epoch=41 total_epochs=50 loss=-22.65195280 lr=1.8594235e-05 elapsed=04:17:51
+2026-08-07T12:40:37+00:00 event=epoch task=2 epoch=42 total_epochs=50 loss=-22.73050302 lr=1.7005243e-05 elapsed=04:19:30
+2026-08-07T12:42:16+00:00 event=epoch task=2 epoch=43 total_epochs=50 loss=-22.80856163 lr=1.5566199e-05 elapsed=04:21:08
+2026-08-07T12:43:55+00:00 event=epoch task=2 epoch=44 total_epochs=50 loss=-22.87748849 lr=1.4282783e-05 elapsed=04:22:47
+2026-08-07T12:45:34+00:00 event=epoch task=2 epoch=45 total_epochs=50 loss=-22.93845366 lr=1.3160058e-05 elapsed=04:24:26
+2026-08-07T12:45:34+00:00 event=evaluation_start task=2 episodes=20
+2026-08-07T12:51:51+00:00 event=evaluation_success task=2 episodes=20 successes=12 success_rate=0.600000 seconds=377.312
+2026-08-07T12:53:30+00:00 event=epoch task=2 epoch=46 total_epochs=50 loss=-22.98042718 lr=1.2202457e-05 elapsed=04:32:22
+2026-08-07T12:55:08+00:00 event=epoch task=2 epoch=47 total_epochs=50 loss=-23.05549058 lr=1.1413758e-05 elapsed=04:34:01
+2026-08-07T12:56:48+00:00 event=epoch task=2 epoch=48 total_epochs=50 loss=-23.06940807 lr=1.0797074e-05 elapsed=04:35:40
+2026-08-07T12:58:28+00:00 event=epoch task=2 epoch=49 total_epochs=50 loss=-23.13159150 lr=1.0354838e-05 elapsed=04:37:20
+2026-08-07T13:00:08+00:00 event=epoch task=2 epoch=50 total_epochs=50 loss=-23.16972079 lr=1.0088797e-05 elapsed=04:39:00
+2026-08-07T13:00:08+00:00 event=evaluation_start task=2 episodes=20
+2026-08-07T13:06:21+00:00 event=evaluation_success task=2 episodes=20 successes=10 success_rate=0.500000 seconds=373.202
+2026-08-07T13:08:08+00:00 event=evaluation_start task=1 episodes=20
+2026-08-07T13:14:46+00:00 event=evaluation_success task=1 episodes=20 successes=0 success_rate=0.000000 seconds=398.367
+2026-08-07T13:14:47+00:00 event=evaluation_start task=2 episodes=20
+2026-08-07T13:21:05+00:00 event=evaluation_success task=2 episodes=20 successes=17 success_rate=0.850000 seconds=378.359
+2026-08-07T13:21:05+00:00 event=checkpoint_save task=2 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/result.pt
+2026-08-07T13:21:05+00:00 event=task_complete task=2 training_seconds=9022.344 evaluation_seconds=883.612 success_rate=0.850000 elapsed_seconds=17985.472
+2026-08-07T13:21:05+00:00 event=task_start task=3 total_tasks=10
+2026-08-07T13:22:08+00:00 event=epoch task=3 epoch=0 total_epochs=50 loss=5.14186394 lr=0.0001 elapsed=05:01:00
+2026-08-07T13:22:08+00:00 event=evaluation_start task=3 episodes=20
+2026-08-07T13:28:21+00:00 event=evaluation_success task=3 episodes=20 successes=0 success_rate=0.000000 seconds=372.709
+2026-08-07T13:28:21+00:00 event=checkpoint_save task=3 epoch=0 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task2_model.pth
+2026-08-07T13:29:49+00:00 event=epoch task=3 epoch=1 total_epochs=50 loss=-15.79505458 lr=0.0001 elapsed=05:08:41
+2026-08-07T13:31:17+00:00 event=epoch task=3 epoch=2 total_epochs=50 loss=-16.95209117 lr=9.9911203e-05 elapsed=05:10:09
+2026-08-07T13:32:45+00:00 event=epoch task=3 epoch=3 total_epochs=50 loss=-17.22921466 lr=9.9645162e-05 elapsed=05:11:37
+2026-08-07T13:34:13+00:00 event=epoch task=3 epoch=4 total_epochs=50 loss=-17.60443551 lr=9.9202926e-05 elapsed=05:13:05
+2026-08-07T13:35:40+00:00 event=epoch task=3 epoch=5 total_epochs=50 loss=-17.84639778 lr=9.8586242e-05 elapsed=05:14:33
+2026-08-07T13:35:40+00:00 event=evaluation_start task=3 episodes=20
+2026-08-07T13:41:57+00:00 event=evaluation_success task=3 episodes=20 successes=19 success_rate=0.950000 seconds=376.376
+2026-08-07T13:41:57+00:00 event=checkpoint_save task=3 epoch=5 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task2_model.pth
+2026-08-07T13:43:24+00:00 event=epoch task=3 epoch=6 total_epochs=50 loss=-18.11229845 lr=9.7797543e-05 elapsed=05:22:16
+2026-08-07T13:44:52+00:00 event=epoch task=3 epoch=7 total_epochs=50 loss=-18.41317197 lr=9.6839942e-05 elapsed=05:23:44
+2026-08-07T13:46:18+00:00 event=epoch task=3 epoch=8 total_epochs=50 loss=-18.62556675 lr=9.5717217e-05 elapsed=05:25:11
+2026-08-07T13:47:45+00:00 event=epoch task=3 epoch=9 total_epochs=50 loss=-18.85121494 lr=9.4433801e-05 elapsed=05:26:37
+2026-08-07T13:49:13+00:00 event=epoch task=3 epoch=10 total_epochs=50 loss=-19.13198100 lr=9.2994757e-05 elapsed=05:28:05
+2026-08-07T13:49:13+00:00 event=evaluation_start task=3 episodes=20
+2026-08-07T13:55:47+00:00 event=evaluation_success task=3 episodes=20 successes=19 success_rate=0.950000 seconds=393.560
+2026-08-07T13:57:14+00:00 event=epoch task=3 epoch=11 total_epochs=50 loss=-19.33969100 lr=9.1405765e-05 elapsed=05:36:06
+2026-08-07T13:58:41+00:00 event=epoch task=3 epoch=12 total_epochs=50 loss=-19.59282060 lr=8.9673096e-05 elapsed=05:37:33
+2026-08-07T14:00:07+00:00 event=epoch task=3 epoch=13 total_epochs=50 loss=-19.80255970 lr=8.7803588e-05 elapsed=05:39:00
+2026-08-07T14:01:34+00:00 event=epoch task=3 epoch=14 total_epochs=50 loss=-20.11393167 lr=8.580462e-05 elapsed=05:40:27
+2026-08-07T14:03:01+00:00 event=epoch task=3 epoch=15 total_epochs=50 loss=-20.21566369 lr=8.368408e-05 elapsed=05:41:53
+2026-08-07T14:03:01+00:00 event=evaluation_start task=3 episodes=20
+2026-08-07T14:04:49+00:00 event=evaluation_success task=3 episodes=20 successes=20 success_rate=1.000000 seconds=108.239
+2026-08-07T14:04:49+00:00 event=checkpoint_save task=3 epoch=15 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task2_model.pth
+2026-08-07T14:06:17+00:00 event=epoch task=3 epoch=16 total_epochs=50 loss=-20.35646484 lr=8.1450336e-05 elapsed=05:45:10
+2026-08-07T14:07:45+00:00 event=epoch task=3 epoch=17 total_epochs=50 loss=-20.64349679 lr=7.9112206e-05 elapsed=05:46:38
+2026-08-07T14:09:13+00:00 event=epoch task=3 epoch=18 total_epochs=50 loss=-20.79860030 lr=7.6678915e-05 elapsed=05:48:05
+2026-08-07T14:10:40+00:00 event=epoch task=3 epoch=19 total_epochs=50 loss=-20.93596941 lr=7.4160068e-05 elapsed=05:49:33
+2026-08-07T14:12:07+00:00 event=epoch task=3 epoch=20 total_epochs=50 loss=-21.15290588 lr=7.1565605e-05 elapsed=05:50:59
+2026-08-07T14:12:07+00:00 event=evaluation_start task=3 episodes=20
+2026-08-07T14:18:33+00:00 event=evaluation_success task=3 episodes=20 successes=11 success_rate=0.550000 seconds=385.492
+2026-08-07T14:20:01+00:00 event=epoch task=3 epoch=21 total_epochs=50 loss=-21.35183536 lr=6.8905765e-05 elapsed=05:58:53
+2026-08-07T14:21:29+00:00 event=epoch task=3 epoch=22 total_epochs=50 loss=-21.57268651 lr=6.6191045e-05 elapsed=06:00:22
+2026-08-07T14:22:57+00:00 event=epoch task=3 epoch=23 total_epochs=50 loss=-21.75205906 lr=6.3432159e-05 elapsed=06:01:50
+2026-08-07T14:24:25+00:00 event=epoch task=3 epoch=24 total_epochs=50 loss=-21.87635560 lr=6.0639996e-05 elapsed=06:03:18
+2026-08-07T14:25:53+00:00 event=epoch task=3 epoch=25 total_epochs=50 loss=-22.01338544 lr=5.7825573e-05 elapsed=06:04:45
+2026-08-07T14:25:53+00:00 event=evaluation_start task=3 episodes=20
+2026-08-07T14:32:21+00:00 event=evaluation_success task=3 episodes=20 successes=17 success_rate=0.850000 seconds=387.876
+2026-08-07T14:33:48+00:00 event=epoch task=3 epoch=26 total_epochs=50 loss=-22.17876950 lr=5.5e-05 elapsed=06:12:40
+2026-08-07T14:35:15+00:00 event=epoch task=3 epoch=27 total_epochs=50 loss=-22.29429823 lr=5.2174427e-05 elapsed=06:14:07
+2026-08-07T14:36:42+00:00 event=epoch task=3 epoch=28 total_epochs=50 loss=-22.50297860 lr=4.9360004e-05 elapsed=06:15:34
+2026-08-07T14:38:09+00:00 event=epoch task=3 epoch=29 total_epochs=50 loss=-22.63621939 lr=4.6567841e-05 elapsed=06:17:01
+2026-08-07T14:39:36+00:00 event=epoch task=3 epoch=30 total_epochs=50 loss=-22.77288142 lr=4.3808955e-05 elapsed=06:18:28
+2026-08-07T14:39:36+00:00 event=evaluation_start task=3 episodes=20
+2026-08-07T14:46:02+00:00 event=evaluation_success task=3 episodes=20 successes=18 success_rate=0.900000 seconds=386.379
+2026-08-07T14:47:29+00:00 event=epoch task=3 epoch=31 total_epochs=50 loss=-22.87900277 lr=4.1094235e-05 elapsed=06:26:22
+2026-08-07T14:48:57+00:00 event=epoch task=3 epoch=32 total_epochs=50 loss=-23.07873817 lr=3.8434395e-05 elapsed=06:27:49
+2026-08-07T14:50:23+00:00 event=epoch task=3 epoch=33 total_epochs=50 loss=-23.16362371 lr=3.5839932e-05 elapsed=06:29:16
+2026-08-07T14:51:50+00:00 event=epoch task=3 epoch=34 total_epochs=50 loss=-23.29662978 lr=3.3321085e-05 elapsed=06:30:42
+2026-08-07T14:53:17+00:00 event=epoch task=3 epoch=35 total_epochs=50 loss=-23.44534715 lr=3.0887794e-05 elapsed=06:32:09
+2026-08-07T14:53:17+00:00 event=evaluation_start task=3 episodes=20
+2026-08-07T14:59:44+00:00 event=evaluation_success task=3 episodes=20 successes=18 success_rate=0.900000 seconds=387.152
+2026-08-07T15:01:12+00:00 event=epoch task=3 epoch=36 total_epochs=50 loss=-23.49909352 lr=2.8549664e-05 elapsed=06:40:04
+2026-08-07T15:02:40+00:00 event=epoch task=3 epoch=37 total_epochs=50 loss=-23.63944056 lr=2.631592e-05 elapsed=06:41:32
+2026-08-07T15:04:07+00:00 event=epoch task=3 epoch=38 total_epochs=50 loss=-23.75554808 lr=2.419538e-05 elapsed=06:43:00
+2026-08-07T15:05:34+00:00 event=epoch task=3 epoch=39 total_epochs=50 loss=-23.83501279 lr=2.2196412e-05 elapsed=06:44:26
+2026-08-07T15:07:00+00:00 event=epoch task=3 epoch=40 total_epochs=50 loss=-23.90985505 lr=2.0326904e-05 elapsed=06:45:53
+2026-08-07T15:07:00+00:00 event=evaluation_start task=3 episodes=20
+2026-08-07T15:13:29+00:00 event=evaluation_success task=3 episodes=20 successes=18 success_rate=0.900000 seconds=388.465
+2026-08-07T15:14:56+00:00 event=epoch task=3 epoch=41 total_epochs=50 loss=-23.98561629 lr=1.8594235e-05 elapsed=06:53:49
+2026-08-07T15:16:23+00:00 event=epoch task=3 epoch=42 total_epochs=50 loss=-24.04924445 lr=1.7005243e-05 elapsed=06:55:15
+2026-08-07T15:17:50+00:00 event=epoch task=3 epoch=43 total_epochs=50 loss=-24.14211813 lr=1.5566199e-05 elapsed=06:56:42
+2026-08-07T15:19:17+00:00 event=epoch task=3 epoch=44 total_epochs=50 loss=-24.21055186 lr=1.4282783e-05 elapsed=06:58:09
+2026-08-07T15:20:44+00:00 event=epoch task=3 epoch=45 total_epochs=50 loss=-24.26425881 lr=1.3160058e-05 elapsed=06:59:36
+2026-08-07T15:20:44+00:00 event=evaluation_start task=3 episodes=20
+2026-08-07T15:27:08+00:00 event=evaluation_success task=3 episodes=20 successes=13 success_rate=0.650000 seconds=384.665
+2026-08-07T15:28:36+00:00 event=epoch task=3 epoch=46 total_epochs=50 loss=-24.30082297 lr=1.2202457e-05 elapsed=07:07:29
+2026-08-07T15:30:04+00:00 event=epoch task=3 epoch=47 total_epochs=50 loss=-24.37109390 lr=1.1413758e-05 elapsed=07:08:57
+2026-08-07T15:31:32+00:00 event=epoch task=3 epoch=48 total_epochs=50 loss=-24.38551962 lr=1.0797074e-05 elapsed=07:10:25
+2026-08-07T15:33:01+00:00 event=epoch task=3 epoch=49 total_epochs=50 loss=-24.45287178 lr=1.0354838e-05 elapsed=07:11:53
+2026-08-07T15:34:29+00:00 event=epoch task=3 epoch=50 total_epochs=50 loss=-24.47608051 lr=1.0088797e-05 elapsed=07:13:21
+2026-08-07T15:34:29+00:00 event=evaluation_start task=3 episodes=20
+2026-08-07T15:40:54+00:00 event=evaluation_success task=3 episodes=20 successes=18 success_rate=0.900000 seconds=385.180
+2026-08-07T15:43:38+00:00 event=evaluation_start task=1 episodes=20
+2026-08-07T15:49:41+00:00 event=evaluation_success task=1 episodes=20 successes=0 success_rate=0.000000 seconds=363.393
+2026-08-07T15:49:41+00:00 event=evaluation_start task=2 episodes=20
+2026-08-07T15:55:38+00:00 event=evaluation_success task=2 episodes=20 successes=0 success_rate=0.000000 seconds=357.140
+2026-08-07T15:55:38+00:00 event=evaluation_start task=3 episodes=20
+2026-08-07T15:57:38+00:00 event=evaluation_success task=3 episodes=20 successes=20 success_rate=1.000000 seconds=119.505
+2026-08-07T15:57:38+00:00 event=checkpoint_save task=3 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/result.pt
+2026-08-07T15:57:38+00:00 event=task_complete task=3 training_seconds=8389.080 evaluation_seconds=1003.627 success_rate=1.000000 elapsed_seconds=27378.181
+2026-08-07T15:57:38+00:00 event=task_start task=4 total_tasks=10
+2026-08-07T15:58:33+00:00 event=epoch task=4 epoch=0 total_epochs=50 loss=15.27427372 lr=0.0001 elapsed=07:37:25
+2026-08-07T15:58:33+00:00 event=evaluation_start task=4 episodes=20
+2026-08-07T16:04:41+00:00 event=evaluation_success task=4 episodes=20 successes=0 success_rate=0.000000 seconds=368.153
+2026-08-07T16:04:41+00:00 event=checkpoint_save task=4 epoch=0 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task3_model.pth
+2026-08-07T16:05:57+00:00 event=epoch task=4 epoch=1 total_epochs=50 loss=-15.83840709 lr=0.0001 elapsed=07:44:49
+2026-08-07T16:07:12+00:00 event=epoch task=4 epoch=2 total_epochs=50 loss=-17.27716679 lr=9.9911203e-05 elapsed=07:46:05
+2026-08-07T16:08:27+00:00 event=epoch task=4 epoch=3 total_epochs=50 loss=-17.83740237 lr=9.9645162e-05 elapsed=07:47:19
+2026-08-07T16:09:42+00:00 event=epoch task=4 epoch=4 total_epochs=50 loss=-18.21952889 lr=9.9202926e-05 elapsed=07:48:34
+2026-08-07T16:10:56+00:00 event=epoch task=4 epoch=5 total_epochs=50 loss=-18.51108545 lr=9.8586242e-05 elapsed=07:49:49
+2026-08-07T16:10:56+00:00 event=evaluation_start task=4 episodes=20
+2026-08-07T16:16:56+00:00 event=evaluation_success task=4 episodes=20 successes=16 success_rate=0.800000 seconds=359.793
+2026-08-07T16:16:56+00:00 event=checkpoint_save task=4 epoch=5 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task3_model.pth
+2026-08-07T16:18:12+00:00 event=epoch task=4 epoch=6 total_epochs=50 loss=-18.76988646 lr=9.7797543e-05 elapsed=07:57:04
+2026-08-07T16:19:26+00:00 event=epoch task=4 epoch=7 total_epochs=50 loss=-19.04878213 lr=9.6839942e-05 elapsed=07:58:19
+2026-08-07T16:20:41+00:00 event=epoch task=4 epoch=8 total_epochs=50 loss=-19.32308010 lr=9.5717217e-05 elapsed=07:59:33
+2026-08-07T16:21:56+00:00 event=epoch task=4 epoch=9 total_epochs=50 loss=-19.51506120 lr=9.4433801e-05 elapsed=08:00:48
+2026-08-07T16:23:10+00:00 event=epoch task=4 epoch=10 total_epochs=50 loss=-19.69807059 lr=9.2994757e-05 elapsed=08:02:03
+2026-08-07T16:23:10+00:00 event=evaluation_start task=4 episodes=20
+2026-08-07T16:29:14+00:00 event=evaluation_success task=4 episodes=20 successes=17 success_rate=0.850000 seconds=363.328
+2026-08-07T16:29:14+00:00 event=checkpoint_save task=4 epoch=10 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task3_model.pth
+2026-08-07T16:30:29+00:00 event=epoch task=4 epoch=11 total_epochs=50 loss=-19.92768711 lr=9.1405765e-05 elapsed=08:09:21
+2026-08-07T16:31:43+00:00 event=epoch task=4 epoch=12 total_epochs=50 loss=-20.12455076 lr=8.9673096e-05 elapsed=08:10:36
+2026-08-07T16:32:58+00:00 event=epoch task=4 epoch=13 total_epochs=50 loss=-20.27940203 lr=8.7803588e-05 elapsed=08:11:51
+2026-08-07T16:34:13+00:00 event=epoch task=4 epoch=14 total_epochs=50 loss=-20.38495529 lr=8.580462e-05 elapsed=08:13:05
+2026-08-07T16:35:28+00:00 event=epoch task=4 epoch=15 total_epochs=50 loss=-20.55591808 lr=8.368408e-05 elapsed=08:14:20
+2026-08-07T16:35:28+00:00 event=evaluation_start task=4 episodes=20
+2026-08-07T16:41:24+00:00 event=evaluation_success task=4 episodes=20 successes=8 success_rate=0.400000 seconds=356.802
+2026-08-07T16:42:40+00:00 event=epoch task=4 epoch=16 total_epochs=50 loss=-20.78019266 lr=8.1450336e-05 elapsed=08:21:33
+2026-08-07T16:43:56+00:00 event=epoch task=4 epoch=17 total_epochs=50 loss=-20.94235791 lr=7.9112206e-05 elapsed=08:22:48
+2026-08-07T16:45:12+00:00 event=epoch task=4 epoch=18 total_epochs=50 loss=-21.04992449 lr=7.6678915e-05 elapsed=08:24:04
+2026-08-07T16:46:27+00:00 event=epoch task=4 epoch=19 total_epochs=50 loss=-21.33070902 lr=7.4160068e-05 elapsed=08:25:20
+2026-08-07T16:47:43+00:00 event=epoch task=4 epoch=20 total_epochs=50 loss=-21.49269085 lr=7.1565605e-05 elapsed=08:26:36
+2026-08-07T16:47:43+00:00 event=evaluation_start task=4 episodes=20
+2026-08-07T16:53:54+00:00 event=evaluation_success task=4 episodes=20 successes=7 success_rate=0.350000 seconds=370.903
+2026-08-07T16:55:09+00:00 event=epoch task=4 epoch=21 total_epochs=50 loss=-21.53168897 lr=6.8905765e-05 elapsed=08:34:01
+2026-08-07T16:56:24+00:00 event=epoch task=4 epoch=22 total_epochs=50 loss=-21.74506452 lr=6.6191045e-05 elapsed=08:35:16
+2026-08-07T16:57:39+00:00 event=epoch task=4 epoch=23 total_epochs=50 loss=-21.89610344 lr=6.3432159e-05 elapsed=08:36:31
+2026-08-07T16:58:54+00:00 event=epoch task=4 epoch=24 total_epochs=50 loss=-21.97912793 lr=6.0639996e-05 elapsed=08:37:46
+2026-08-07T17:00:10+00:00 event=epoch task=4 epoch=25 total_epochs=50 loss=-22.15682650 lr=5.7825573e-05 elapsed=08:39:02
+2026-08-07T17:00:10+00:00 event=evaluation_start task=4 episodes=20
+2026-08-07T17:06:06+00:00 event=evaluation_success task=4 episodes=20 successes=9 success_rate=0.450000 seconds=356.464
+2026-08-07T17:07:21+00:00 event=epoch task=4 epoch=26 total_epochs=50 loss=-22.27266267 lr=5.5e-05 elapsed=08:46:13
+2026-08-07T17:08:36+00:00 event=epoch task=4 epoch=27 total_epochs=50 loss=-22.40074992 lr=5.2174427e-05 elapsed=08:47:28
+2026-08-07T17:09:50+00:00 event=epoch task=4 epoch=28 total_epochs=50 loss=-22.57513326 lr=4.9360004e-05 elapsed=08:48:43
+2026-08-07T17:11:05+00:00 event=epoch task=4 epoch=29 total_epochs=50 loss=-22.65072191 lr=4.6567841e-05 elapsed=08:49:57
+2026-08-07T17:12:19+00:00 event=epoch task=4 epoch=30 total_epochs=50 loss=-22.75253453 lr=4.3808955e-05 elapsed=08:51:12
+2026-08-07T17:12:19+00:00 event=evaluation_start task=4 episodes=20
+2026-08-07T17:18:24+00:00 event=evaluation_success task=4 episodes=20 successes=13 success_rate=0.650000 seconds=364.514
+2026-08-07T17:19:39+00:00 event=epoch task=4 epoch=31 total_epochs=50 loss=-22.90653601 lr=4.1094235e-05 elapsed=08:58:32
+2026-08-07T17:20:55+00:00 event=epoch task=4 epoch=32 total_epochs=50 loss=-23.01601890 lr=3.8434395e-05 elapsed=08:59:47
+2026-08-07T17:22:10+00:00 event=epoch task=4 epoch=33 total_epochs=50 loss=-23.11376341 lr=3.5839932e-05 elapsed=09:01:03
+2026-08-07T17:23:26+00:00 event=epoch task=4 epoch=34 total_epochs=50 loss=-23.21296267 lr=3.3321085e-05 elapsed=09:02:18
+2026-08-07T17:24:40+00:00 event=epoch task=4 epoch=35 total_epochs=50 loss=-23.27866685 lr=3.0887794e-05 elapsed=09:03:33
+2026-08-07T17:24:40+00:00 event=evaluation_start task=4 episodes=20
+2026-08-07T17:30:39+00:00 event=evaluation_success task=4 episodes=20 successes=12 success_rate=0.600000 seconds=358.573
+2026-08-07T17:31:55+00:00 event=epoch task=4 epoch=36 total_epochs=50 loss=-23.35627153 lr=2.8549664e-05 elapsed=09:10:47
+2026-08-07T17:33:10+00:00 event=epoch task=4 epoch=37 total_epochs=50 loss=-23.43631931 lr=2.631592e-05 elapsed=09:12:02
+2026-08-07T17:34:25+00:00 event=epoch task=4 epoch=38 total_epochs=50 loss=-23.55593640 lr=2.419538e-05 elapsed=09:13:18
+2026-08-07T17:35:40+00:00 event=epoch task=4 epoch=39 total_epochs=50 loss=-23.62519774 lr=2.2196412e-05 elapsed=09:14:32
+2026-08-07T17:36:56+00:00 event=epoch task=4 epoch=40 total_epochs=50 loss=-23.69153034 lr=2.0326904e-05 elapsed=09:15:48
+2026-08-07T17:36:56+00:00 event=evaluation_start task=4 episodes=20
+2026-08-07T17:42:57+00:00 event=evaluation_success task=4 episodes=20 successes=10 success_rate=0.500000 seconds=361.139
+2026-08-07T17:44:12+00:00 event=epoch task=4 epoch=41 total_epochs=50 loss=-23.75974600 lr=1.8594235e-05 elapsed=09:23:04
+2026-08-07T17:45:27+00:00 event=epoch task=4 epoch=42 total_epochs=50 loss=-23.86970172 lr=1.7005243e-05 elapsed=09:24:19
+2026-08-07T17:46:42+00:00 event=epoch task=4 epoch=43 total_epochs=50 loss=-23.91258733 lr=1.5566199e-05 elapsed=09:25:34
+2026-08-07T17:47:57+00:00 event=epoch task=4 epoch=44 total_epochs=50 loss=-23.93639853 lr=1.4282783e-05 elapsed=09:26:49
+2026-08-07T17:49:12+00:00 event=epoch task=4 epoch=45 total_epochs=50 loss=-23.97133591 lr=1.3160058e-05 elapsed=09:28:04
+2026-08-07T17:49:12+00:00 event=evaluation_start task=4 episodes=20
+2026-08-07T17:55:19+00:00 event=evaluation_success task=4 episodes=20 successes=11 success_rate=0.550000 seconds=367.636
+2026-08-07T17:56:35+00:00 event=epoch task=4 epoch=46 total_epochs=50 loss=-24.01230947 lr=1.2202457e-05 elapsed=09:35:28
+2026-08-07T17:57:50+00:00 event=epoch task=4 epoch=47 total_epochs=50 loss=-24.07357405 lr=1.1413758e-05 elapsed=09:36:42
+2026-08-07T17:59:05+00:00 event=epoch task=4 epoch=48 total_epochs=50 loss=-24.10178491 lr=1.0797074e-05 elapsed=09:37:57
+2026-08-07T18:00:20+00:00 event=epoch task=4 epoch=49 total_epochs=50 loss=-24.14341138 lr=1.0354838e-05 elapsed=09:39:12
+2026-08-07T18:01:34+00:00 event=epoch task=4 epoch=50 total_epochs=50 loss=-24.14895326 lr=1.0088797e-05 elapsed=09:40:27
+2026-08-07T18:01:34+00:00 event=evaluation_start task=4 episodes=20
+2026-08-07T18:07:36+00:00 event=evaluation_success task=4 episodes=20 successes=14 success_rate=0.700000 seconds=361.767
+2026-08-07T18:11:06+00:00 event=evaluation_start task=1 episodes=20
+2026-08-07T18:16:59+00:00 event=evaluation_success task=1 episodes=20 successes=0 success_rate=0.000000 seconds=353.138
+2026-08-07T18:16:59+00:00 event=evaluation_start task=2 episodes=20
+2026-08-07T18:23:00+00:00 event=evaluation_success task=2 episodes=20 successes=0 success_rate=0.000000 seconds=361.516
+2026-08-07T18:23:00+00:00 event=evaluation_start task=3 episodes=20
+2026-08-07T18:28:56+00:00 event=evaluation_success task=3 episodes=20 successes=0 success_rate=0.000000 seconds=355.241
+2026-08-07T18:28:56+00:00 event=evaluation_start task=4 episodes=20
+2026-08-07T18:34:55+00:00 event=evaluation_success task=4 episodes=20 successes=17 success_rate=0.850000 seconds=359.094
+2026-08-07T18:34:55+00:00 event=checkpoint_save task=4 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/result.pt
+2026-08-07T18:34:55+00:00 event=task_complete task=4 training_seconds=7798.516 evaluation_seconds=1638.587 success_rate=0.850000 elapsed_seconds=36815.286
+2026-08-07T18:34:55+00:00 event=task_start task=5 total_tasks=10
+2026-08-07T18:36:16+00:00 event=epoch task=5 epoch=0 total_epochs=50 loss=39.50250205 lr=0.0001 elapsed=10:15:08
+2026-08-07T18:36:16+00:00 event=evaluation_start task=5 episodes=20
+2026-08-07T18:42:22+00:00 event=evaluation_success task=5 episodes=20 successes=0 success_rate=0.000000 seconds=366.636
+2026-08-07T18:42:22+00:00 event=checkpoint_save task=5 epoch=0 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task4_model.pth
+2026-08-07T18:44:15+00:00 event=epoch task=5 epoch=1 total_epochs=50 loss=-14.99974127 lr=0.0001 elapsed=10:23:08
+2026-08-07T18:46:08+00:00 event=epoch task=5 epoch=2 total_epochs=50 loss=-16.48174170 lr=9.9911203e-05 elapsed=10:25:00
+2026-08-07T18:47:58+00:00 event=epoch task=5 epoch=3 total_epochs=50 loss=-16.95771490 lr=9.9645162e-05 elapsed=10:26:51
+2026-08-07T18:49:49+00:00 event=epoch task=5 epoch=4 total_epochs=50 loss=-17.36589539 lr=9.9202926e-05 elapsed=10:28:41
+2026-08-07T18:51:40+00:00 event=epoch task=5 epoch=5 total_epochs=50 loss=-17.73193573 lr=9.8586242e-05 elapsed=10:30:33
+2026-08-07T18:51:40+00:00 event=evaluation_start task=5 episodes=20
+2026-08-07T18:57:50+00:00 event=evaluation_success task=5 episodes=20 successes=14 success_rate=0.700000 seconds=369.103
+2026-08-07T18:57:50+00:00 event=checkpoint_save task=5 epoch=5 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task4_model.pth
+2026-08-07T18:59:41+00:00 event=epoch task=5 epoch=6 total_epochs=50 loss=-18.06630873 lr=9.7797543e-05 elapsed=10:38:34
+2026-08-07T19:01:32+00:00 event=epoch task=5 epoch=7 total_epochs=50 loss=-18.39130923 lr=9.6839942e-05 elapsed=10:40:24
+2026-08-07T19:03:23+00:00 event=epoch task=5 epoch=8 total_epochs=50 loss=-18.67092768 lr=9.5717217e-05 elapsed=10:42:15
+2026-08-07T19:05:15+00:00 event=epoch task=5 epoch=9 total_epochs=50 loss=-18.91020455 lr=9.4433801e-05 elapsed=10:44:07
+2026-08-07T19:07:06+00:00 event=epoch task=5 epoch=10 total_epochs=50 loss=-19.17593240 lr=9.2994757e-05 elapsed=10:45:59
+2026-08-07T19:07:06+00:00 event=evaluation_start task=5 episodes=20
+2026-08-07T19:13:19+00:00 event=evaluation_success task=5 episodes=20 successes=15 success_rate=0.750000 seconds=373.150
+2026-08-07T19:13:19+00:00 event=checkpoint_save task=5 epoch=10 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task4_model.pth
+2026-08-07T19:15:11+00:00 event=epoch task=5 epoch=11 total_epochs=50 loss=-19.38825523 lr=9.1405765e-05 elapsed=10:54:04
+2026-08-07T19:17:03+00:00 event=epoch task=5 epoch=12 total_epochs=50 loss=-19.62983448 lr=8.9673096e-05 elapsed=10:55:55
+2026-08-07T19:18:54+00:00 event=epoch task=5 epoch=13 total_epochs=50 loss=-19.82537075 lr=8.7803588e-05 elapsed=10:57:46
+2026-08-07T19:20:46+00:00 event=epoch task=5 epoch=14 total_epochs=50 loss=-20.02260349 lr=8.580462e-05 elapsed=10:59:38
+2026-08-07T19:22:37+00:00 event=epoch task=5 epoch=15 total_epochs=50 loss=-20.20326111 lr=8.368408e-05 elapsed=11:01:30
+2026-08-07T19:22:37+00:00 event=evaluation_start task=5 episodes=20
+2026-08-07T19:28:51+00:00 event=evaluation_success task=5 episodes=20 successes=11 success_rate=0.550000 seconds=373.311
+2026-08-07T19:30:42+00:00 event=epoch task=5 epoch=16 total_epochs=50 loss=-20.44517957 lr=8.1450336e-05 elapsed=11:09:34
+2026-08-07T19:32:33+00:00 event=epoch task=5 epoch=17 total_epochs=50 loss=-20.60065165 lr=7.9112206e-05 elapsed=11:11:26
+2026-08-07T19:34:24+00:00 event=epoch task=5 epoch=18 total_epochs=50 loss=-20.75846957 lr=7.6678915e-05 elapsed=11:13:17
+2026-08-07T19:36:16+00:00 event=epoch task=5 epoch=19 total_epochs=50 loss=-20.95345074 lr=7.4160068e-05 elapsed=11:15:08
+2026-08-07T19:38:08+00:00 event=epoch task=5 epoch=20 total_epochs=50 loss=-21.11052820 lr=7.1565605e-05 elapsed=11:17:00
+2026-08-07T19:38:08+00:00 event=evaluation_start task=5 episodes=20
+2026-08-07T19:44:20+00:00 event=evaluation_success task=5 episodes=20 successes=17 success_rate=0.850000 seconds=372.529
+2026-08-07T19:44:20+00:00 event=checkpoint_save task=5 epoch=20 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task4_model.pth
+2026-08-07T19:46:12+00:00 event=epoch task=5 epoch=21 total_epochs=50 loss=-21.31233836 lr=6.8905765e-05 elapsed=11:25:04
+2026-08-07T19:48:04+00:00 event=epoch task=5 epoch=22 total_epochs=50 loss=-21.46338552 lr=6.6191045e-05 elapsed=11:26:56
+2026-08-07T19:49:55+00:00 event=epoch task=5 epoch=23 total_epochs=50 loss=-21.57864339 lr=6.3432159e-05 elapsed=11:28:47
+2026-08-07T19:51:47+00:00 event=epoch task=5 epoch=24 total_epochs=50 loss=-21.76750938 lr=6.0639996e-05 elapsed=11:30:39
+2026-08-07T19:53:38+00:00 event=epoch task=5 epoch=25 total_epochs=50 loss=-21.91157965 lr=5.7825573e-05 elapsed=11:32:30
+2026-08-07T19:53:38+00:00 event=evaluation_start task=5 episodes=20
+2026-08-07T19:59:47+00:00 event=evaluation_success task=5 episodes=20 successes=15 success_rate=0.750000 seconds=369.809
+2026-08-07T20:01:40+00:00 event=epoch task=5 epoch=26 total_epochs=50 loss=-22.06179526 lr=5.5e-05 elapsed=11:40:32
+2026-08-07T20:03:32+00:00 event=epoch task=5 epoch=27 total_epochs=50 loss=-22.20334362 lr=5.2174427e-05 elapsed=11:42:24
+2026-08-07T20:05:24+00:00 event=epoch task=5 epoch=28 total_epochs=50 loss=-22.36514334 lr=4.9360004e-05 elapsed=11:44:16
+2026-08-07T20:07:15+00:00 event=epoch task=5 epoch=29 total_epochs=50 loss=-22.45793462 lr=4.6567841e-05 elapsed=11:46:08
+2026-08-07T20:09:05+00:00 event=epoch task=5 epoch=30 total_epochs=50 loss=-22.56712551 lr=4.3808955e-05 elapsed=11:47:58
+2026-08-07T20:09:05+00:00 event=evaluation_start task=5 episodes=20
+2026-08-07T20:15:28+00:00 event=evaluation_success task=5 episodes=20 successes=12 success_rate=0.600000 seconds=382.277
+2026-08-07T20:17:18+00:00 event=epoch task=5 epoch=31 total_epochs=50 loss=-22.68802649 lr=4.1094235e-05 elapsed=11:56:11
+2026-08-07T20:19:09+00:00 event=epoch task=5 epoch=32 total_epochs=50 loss=-22.82383730 lr=3.8434395e-05 elapsed=11:58:02
+2026-08-07T20:20:59+00:00 event=epoch task=5 epoch=33 total_epochs=50 loss=-22.94953222 lr=3.5839932e-05 elapsed=11:59:52
+2026-08-07T20:22:50+00:00 event=epoch task=5 epoch=34 total_epochs=50 loss=-23.03726611 lr=3.3321085e-05 elapsed=12:01:42
+2026-08-07T20:24:40+00:00 event=epoch task=5 epoch=35 total_epochs=50 loss=-23.13568320 lr=3.0887794e-05 elapsed=12:03:32
+2026-08-07T20:24:40+00:00 event=evaluation_start task=5 episodes=20
+2026-08-07T20:30:53+00:00 event=evaluation_success task=5 episodes=20 successes=15 success_rate=0.750000 seconds=373.615
+2026-08-07T20:32:44+00:00 event=epoch task=5 epoch=36 total_epochs=50 loss=-23.24191511 lr=2.8549664e-05 elapsed=12:11:36
+2026-08-07T20:34:34+00:00 event=epoch task=5 epoch=37 total_epochs=50 loss=-23.33102669 lr=2.631592e-05 elapsed=12:13:26
+2026-08-07T20:36:24+00:00 event=epoch task=5 epoch=38 total_epochs=50 loss=-23.41009887 lr=2.419538e-05 elapsed=12:15:17
+2026-08-07T20:38:16+00:00 event=epoch task=5 epoch=39 total_epochs=50 loss=-23.50335131 lr=2.2196412e-05 elapsed=12:17:08
+2026-08-07T20:40:06+00:00 event=epoch task=5 epoch=40 total_epochs=50 loss=-23.56616878 lr=2.0326904e-05 elapsed=12:18:58
+2026-08-07T20:40:06+00:00 event=evaluation_start task=5 episodes=20
+2026-08-07T20:46:17+00:00 event=evaluation_success task=5 episodes=20 successes=13 success_rate=0.650000 seconds=370.754
+2026-08-07T20:48:07+00:00 event=epoch task=5 epoch=41 total_epochs=50 loss=-23.65476863 lr=1.8594235e-05 elapsed=12:26:59
+2026-08-07T20:49:57+00:00 event=epoch task=5 epoch=42 total_epochs=50 loss=-23.71074878 lr=1.7005243e-05 elapsed=12:28:50
+2026-08-07T20:51:47+00:00 event=epoch task=5 epoch=43 total_epochs=50 loss=-23.75882520 lr=1.5566199e-05 elapsed=12:30:40
+2026-08-07T20:53:38+00:00 event=epoch task=5 epoch=44 total_epochs=50 loss=-23.83820112 lr=1.4282783e-05 elapsed=12:32:31
+2026-08-07T20:55:29+00:00 event=epoch task=5 epoch=45 total_epochs=50 loss=-23.88132575 lr=1.3160058e-05 elapsed=12:34:22
+2026-08-07T20:55:29+00:00 event=evaluation_start task=5 episodes=20
+2026-08-07T21:01:40+00:00 event=evaluation_success task=5 episodes=20 successes=10 success_rate=0.500000 seconds=370.155
+2026-08-07T21:03:31+00:00 event=epoch task=5 epoch=46 total_epochs=50 loss=-23.91229723 lr=1.2202457e-05 elapsed=12:42:24
+2026-08-07T21:05:23+00:00 event=epoch task=5 epoch=47 total_epochs=50 loss=-23.97133684 lr=1.1413758e-05 elapsed=12:44:15
+2026-08-07T21:07:14+00:00 event=epoch task=5 epoch=48 total_epochs=50 loss=-24.00065002 lr=1.0797074e-05 elapsed=12:46:06
+2026-08-07T21:09:05+00:00 event=epoch task=5 epoch=49 total_epochs=50 loss=-24.01445731 lr=1.0354838e-05 elapsed=12:47:58
+2026-08-07T21:10:57+00:00 event=epoch task=5 epoch=50 total_epochs=50 loss=-24.05012401 lr=1.0088797e-05 elapsed=12:49:49
+2026-08-07T21:10:57+00:00 event=evaluation_start task=5 episodes=20
+2026-08-07T21:17:06+00:00 event=evaluation_success task=5 episodes=20 successes=12 success_rate=0.600000 seconds=369.306
+2026-08-07T21:21:40+00:00 event=evaluation_start task=1 episodes=20
+2026-08-07T21:27:36+00:00 event=evaluation_success task=1 episodes=20 successes=0 success_rate=0.000000 seconds=355.948
+2026-08-07T21:27:36+00:00 event=evaluation_start task=2 episodes=20
+2026-08-07T21:33:35+00:00 event=evaluation_success task=2 episodes=20 successes=0 success_rate=0.000000 seconds=359.239
+2026-08-07T21:33:35+00:00 event=evaluation_start task=3 episodes=20
+2026-08-07T21:39:38+00:00 event=evaluation_success task=3 episodes=20 successes=0 success_rate=0.000000 seconds=362.294
+2026-08-07T21:39:38+00:00 event=evaluation_start task=4 episodes=20
+2026-08-07T21:45:43+00:00 event=evaluation_success task=4 episodes=20 successes=0 success_rate=0.000000 seconds=364.838
+2026-08-07T21:45:43+00:00 event=evaluation_start task=5 episodes=20
+2026-08-07T21:51:57+00:00 event=evaluation_success task=5 episodes=20 successes=16 success_rate=0.800000 seconds=374.867
+2026-08-07T21:51:57+00:00 event=checkpoint_save task=5 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/result.pt
+2026-08-07T21:51:57+00:00 event=task_complete task=5 training_seconds=9731.375 evaluation_seconds=2091.353 success_rate=0.800000 elapsed_seconds=48638.016
+2026-08-07T21:51:57+00:00 event=task_start task=6 total_tasks=10
+2026-08-07T21:53:00+00:00 event=epoch task=6 epoch=0 total_epochs=50 loss=85.21591788 lr=0.0001 elapsed=13:31:52
+2026-08-07T21:53:00+00:00 event=evaluation_start task=6 episodes=20
+2026-08-07T21:59:03+00:00 event=evaluation_success task=6 episodes=20 successes=0 success_rate=0.000000 seconds=362.808
+2026-08-07T21:59:03+00:00 event=checkpoint_save task=6 epoch=0 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task5_model.pth
+2026-08-07T22:00:30+00:00 event=epoch task=6 epoch=1 total_epochs=50 loss=-12.81829162 lr=0.0001 elapsed=13:39:22
+2026-08-07T22:01:55+00:00 event=epoch task=6 epoch=2 total_epochs=50 loss=-15.52756978 lr=9.9911203e-05 elapsed=13:40:48
+2026-08-07T22:03:22+00:00 event=epoch task=6 epoch=3 total_epochs=50 loss=-16.15241929 lr=9.9645162e-05 elapsed=13:42:14
+2026-08-07T22:04:48+00:00 event=epoch task=6 epoch=4 total_epochs=50 loss=-16.63110248 lr=9.9202926e-05 elapsed=13:43:40
+2026-08-07T22:06:13+00:00 event=epoch task=6 epoch=5 total_epochs=50 loss=-17.00333044 lr=9.8586242e-05 elapsed=13:45:06
+2026-08-07T22:06:13+00:00 event=evaluation_start task=6 episodes=20
+2026-08-07T22:12:31+00:00 event=evaluation_success task=6 episodes=20 successes=0 success_rate=0.000000 seconds=377.233
+2026-08-07T22:13:58+00:00 event=epoch task=6 epoch=6 total_epochs=50 loss=-17.41189658 lr=9.7797543e-05 elapsed=13:52:50
+2026-08-07T22:15:25+00:00 event=epoch task=6 epoch=7 total_epochs=50 loss=-17.72095457 lr=9.6839942e-05 elapsed=13:54:17
+2026-08-07T22:16:52+00:00 event=epoch task=6 epoch=8 total_epochs=50 loss=-18.08374867 lr=9.5717217e-05 elapsed=13:55:45
+2026-08-07T22:18:20+00:00 event=epoch task=6 epoch=9 total_epochs=50 loss=-18.33782736 lr=9.4433801e-05 elapsed=13:57:12
+2026-08-07T22:19:45+00:00 event=epoch task=6 epoch=10 total_epochs=50 loss=-18.56314284 lr=9.2994757e-05 elapsed=13:58:38
+2026-08-07T22:19:45+00:00 event=evaluation_start task=6 episodes=20
+2026-08-07T22:26:15+00:00 event=evaluation_success task=6 episodes=20 successes=14 success_rate=0.700000 seconds=390.019
+2026-08-07T22:26:16+00:00 event=checkpoint_save task=6 epoch=10 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task5_model.pth
+2026-08-07T22:27:41+00:00 event=epoch task=6 epoch=11 total_epochs=50 loss=-18.82180659 lr=9.1405765e-05 elapsed=14:06:34
+2026-08-07T22:29:07+00:00 event=epoch task=6 epoch=12 total_epochs=50 loss=-19.00004610 lr=8.9673096e-05 elapsed=14:08:00
+2026-08-07T22:30:33+00:00 event=epoch task=6 epoch=13 total_epochs=50 loss=-19.26303034 lr=8.7803588e-05 elapsed=14:09:25
+2026-08-07T22:31:59+00:00 event=epoch task=6 epoch=14 total_epochs=50 loss=-19.49065395 lr=8.580462e-05 elapsed=14:10:51
+2026-08-07T22:33:25+00:00 event=epoch task=6 epoch=15 total_epochs=50 loss=-19.65402331 lr=8.368408e-05 elapsed=14:12:17
+2026-08-07T22:33:25+00:00 event=evaluation_start task=6 episodes=20
+2026-08-07T22:40:00+00:00 event=evaluation_success task=6 episodes=20 successes=15 success_rate=0.750000 seconds=394.810
+2026-08-07T22:40:00+00:00 event=checkpoint_save task=6 epoch=15 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task5_model.pth
+2026-08-07T22:41:27+00:00 event=epoch task=6 epoch=16 total_epochs=50 loss=-19.83707996 lr=8.1450336e-05 elapsed=14:20:19
+2026-08-07T22:42:53+00:00 event=epoch task=6 epoch=17 total_epochs=50 loss=-20.04042373 lr=7.9112206e-05 elapsed=14:21:45
+2026-08-07T22:44:19+00:00 event=epoch task=6 epoch=18 total_epochs=50 loss=-20.25485087 lr=7.6678915e-05 elapsed=14:23:11
+2026-08-07T22:45:45+00:00 event=epoch task=6 epoch=19 total_epochs=50 loss=-20.38294136 lr=7.4160068e-05 elapsed=14:24:37
+2026-08-07T22:47:11+00:00 event=epoch task=6 epoch=20 total_epochs=50 loss=-20.55011226 lr=7.1565605e-05 elapsed=14:26:03
+2026-08-07T22:47:11+00:00 event=evaluation_start task=6 episodes=20
+2026-08-07T22:53:35+00:00 event=evaluation_success task=6 episodes=20 successes=10 success_rate=0.500000 seconds=384.901
+2026-08-07T22:55:03+00:00 event=epoch task=6 epoch=21 total_epochs=50 loss=-20.72334254 lr=6.8905765e-05 elapsed=14:33:55
+2026-08-07T22:56:30+00:00 event=epoch task=6 epoch=22 total_epochs=50 loss=-20.83631203 lr=6.6191045e-05 elapsed=14:35:22
+2026-08-07T22:57:57+00:00 event=epoch task=6 epoch=23 total_epochs=50 loss=-20.99477732 lr=6.3432159e-05 elapsed=14:36:50
+2026-08-07T22:59:24+00:00 event=epoch task=6 epoch=24 total_epochs=50 loss=-21.11473030 lr=6.0639996e-05 elapsed=14:38:17
+2026-08-07T23:00:52+00:00 event=epoch task=6 epoch=25 total_epochs=50 loss=-21.30890294 lr=5.7825573e-05 elapsed=14:39:44
+2026-08-07T23:00:52+00:00 event=evaluation_start task=6 episodes=20
+2026-08-07T23:07:20+00:00 event=evaluation_success task=6 episodes=20 successes=12 success_rate=0.600000 seconds=388.233
+2026-08-07T23:08:46+00:00 event=epoch task=6 epoch=26 total_epochs=50 loss=-21.42728702 lr=5.5e-05 elapsed=14:47:38
+2026-08-07T23:10:12+00:00 event=epoch task=6 epoch=27 total_epochs=50 loss=-21.55796450 lr=5.2174427e-05 elapsed=14:49:05
+2026-08-07T23:11:38+00:00 event=epoch task=6 epoch=28 total_epochs=50 loss=-21.68102203 lr=4.9360004e-05 elapsed=14:50:30
+2026-08-07T23:13:04+00:00 event=epoch task=6 epoch=29 total_epochs=50 loss=-21.78724253 lr=4.6567841e-05 elapsed=14:51:56
+2026-08-07T23:14:30+00:00 event=epoch task=6 epoch=30 total_epochs=50 loss=-21.90585563 lr=4.3808955e-05 elapsed=14:53:22
+2026-08-07T23:14:30+00:00 event=evaluation_start task=6 episodes=20
+2026-08-07T23:20:59+00:00 event=evaluation_success task=6 episodes=20 successes=17 success_rate=0.850000 seconds=389.172
+2026-08-07T23:20:59+00:00 event=checkpoint_save task=6 epoch=30 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task5_model.pth
+2026-08-07T23:22:27+00:00 event=epoch task=6 epoch=31 total_epochs=50 loss=-22.04056963 lr=4.1094235e-05 elapsed=15:01:19
+2026-08-07T23:23:54+00:00 event=epoch task=6 epoch=32 total_epochs=50 loss=-22.11176777 lr=3.8434395e-05 elapsed=15:02:46
+2026-08-07T23:25:21+00:00 event=epoch task=6 epoch=33 total_epochs=50 loss=-22.27366401 lr=3.5839932e-05 elapsed=15:04:14
+2026-08-07T23:26:48+00:00 event=epoch task=6 epoch=34 total_epochs=50 loss=-22.35649149 lr=3.3321085e-05 elapsed=15:05:41
+2026-08-07T23:28:16+00:00 event=epoch task=6 epoch=35 total_epochs=50 loss=-22.39839104 lr=3.0887794e-05 elapsed=15:07:08
+2026-08-07T23:28:16+00:00 event=evaluation_start task=6 episodes=20
+2026-08-07T23:34:40+00:00 event=evaluation_success task=6 episodes=20 successes=9 success_rate=0.450000 seconds=383.994
+2026-08-07T23:36:06+00:00 event=epoch task=6 epoch=36 total_epochs=50 loss=-22.49283999 lr=2.8549664e-05 elapsed=15:14:58
+2026-08-07T23:37:34+00:00 event=epoch task=6 epoch=37 total_epochs=50 loss=-22.57882974 lr=2.631592e-05 elapsed=15:16:26
+2026-08-07T23:39:00+00:00 event=epoch task=6 epoch=38 total_epochs=50 loss=-22.64973693 lr=2.419538e-05 elapsed=15:17:53
+2026-08-07T23:40:27+00:00 event=epoch task=6 epoch=39 total_epochs=50 loss=-22.74446681 lr=2.2196412e-05 elapsed=15:19:19
+2026-08-07T23:41:53+00:00 event=epoch task=6 epoch=40 total_epochs=50 loss=-22.80744909 lr=2.0326904e-05 elapsed=15:20:46
+2026-08-07T23:41:53+00:00 event=evaluation_start task=6 episodes=20
+2026-08-07T23:48:21+00:00 event=evaluation_success task=6 episodes=20 successes=11 success_rate=0.550000 seconds=387.701
+2026-08-07T23:49:49+00:00 event=epoch task=6 epoch=41 total_epochs=50 loss=-22.87338944 lr=1.8594235e-05 elapsed=15:28:41
+2026-08-07T23:51:17+00:00 event=epoch task=6 epoch=42 total_epochs=50 loss=-22.93251817 lr=1.7005243e-05 elapsed=15:30:09
+2026-08-07T23:52:45+00:00 event=epoch task=6 epoch=43 total_epochs=50 loss=-22.96712669 lr=1.5566199e-05 elapsed=15:31:37
+2026-08-07T23:54:13+00:00 event=epoch task=6 epoch=44 total_epochs=50 loss=-23.03388877 lr=1.4282783e-05 elapsed=15:33:05
+2026-08-07T23:55:40+00:00 event=epoch task=6 epoch=45 total_epochs=50 loss=-23.06132819 lr=1.3160058e-05 elapsed=15:34:33
+2026-08-07T23:55:40+00:00 event=evaluation_start task=6 episodes=20
+2026-08-08T00:02:06+00:00 event=evaluation_success task=6 episodes=20 successes=7 success_rate=0.350000 seconds=385.509
+2026-08-08T00:03:33+00:00 event=epoch task=6 epoch=46 total_epochs=50 loss=-23.11165321 lr=1.2202457e-05 elapsed=15:42:25
+2026-08-08T00:04:59+00:00 event=epoch task=6 epoch=47 total_epochs=50 loss=-23.14309443 lr=1.1413758e-05 elapsed=15:43:51
+2026-08-08T00:06:26+00:00 event=epoch task=6 epoch=48 total_epochs=50 loss=-23.15481625 lr=1.0797074e-05 elapsed=15:45:18
+2026-08-08T00:07:52+00:00 event=epoch task=6 epoch=49 total_epochs=50 loss=-23.19790827 lr=1.0354838e-05 elapsed=15:46:44
+2026-08-08T00:09:18+00:00 event=epoch task=6 epoch=50 total_epochs=50 loss=-23.23344863 lr=1.0088797e-05 elapsed=15:48:11
+2026-08-08T00:09:18+00:00 event=evaluation_start task=6 episodes=20
+2026-08-08T00:15:45+00:00 event=evaluation_success task=6 episodes=20 successes=10 success_rate=0.500000 seconds=387.029
+2026-08-08T00:21:17+00:00 event=evaluation_start task=1 episodes=20
+2026-08-08T00:27:38+00:00 event=evaluation_success task=1 episodes=20 successes=0 success_rate=0.000000 seconds=381.657
+2026-08-08T00:27:38+00:00 event=evaluation_start task=2 episodes=20
+2026-08-08T00:33:52+00:00 event=evaluation_success task=2 episodes=20 successes=0 success_rate=0.000000 seconds=374.105
+2026-08-08T00:33:52+00:00 event=evaluation_start task=3 episodes=20
+2026-08-08T00:40:05+00:00 event=evaluation_success task=3 episodes=20 successes=0 success_rate=0.000000 seconds=372.838
+2026-08-08T00:40:05+00:00 event=evaluation_start task=4 episodes=20
+2026-08-08T00:46:22+00:00 event=evaluation_success task=4 episodes=20 successes=0 success_rate=0.000000 seconds=376.594
+2026-08-08T00:46:22+00:00 event=evaluation_start task=5 episodes=20
+2026-08-08T00:52:32+00:00 event=evaluation_success task=5 episodes=20 successes=0 success_rate=0.000000 seconds=370.332
+2026-08-08T00:52:32+00:00 event=evaluation_start task=6 episodes=20
+2026-08-08T00:59:00+00:00 event=evaluation_success task=6 episodes=20 successes=10 success_rate=0.500000 seconds=388.152
+2026-08-08T00:59:00+00:00 event=checkpoint_save task=6 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/result.pt
+2026-08-08T00:59:00+00:00 event=task_complete task=6 training_seconds=8627.983 evaluation_seconds=2594.946 success_rate=0.500000 elapsed_seconds=59860.948
+2026-08-08T00:59:00+00:00 event=task_start task=7 total_tasks=10
+2026-08-08T01:00:10+00:00 event=epoch task=7 epoch=0 total_epochs=50 loss=66.07362699 lr=0.0001 elapsed=16:39:02
+2026-08-08T01:00:10+00:00 event=evaluation_start task=7 episodes=20
+2026-08-08T01:06:21+00:00 event=evaluation_success task=7 episodes=20 successes=0 success_rate=0.000000 seconds=371.026
+2026-08-08T01:06:21+00:00 event=checkpoint_save task=7 epoch=0 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task6_model.pth
+2026-08-08T01:07:56+00:00 event=epoch task=7 epoch=1 total_epochs=50 loss=-14.48689281 lr=0.0001 elapsed=16:46:48
+2026-08-08T01:09:30+00:00 event=epoch task=7 epoch=2 total_epochs=50 loss=-17.16320647 lr=9.9911203e-05 elapsed=16:48:22
+2026-08-08T01:11:03+00:00 event=epoch task=7 epoch=3 total_epochs=50 loss=-17.80376013 lr=9.9645162e-05 elapsed=16:49:56
+2026-08-08T01:12:37+00:00 event=epoch task=7 epoch=4 total_epochs=50 loss=-18.33818974 lr=9.9202926e-05 elapsed=16:51:29
+2026-08-08T01:14:11+00:00 event=epoch task=7 epoch=5 total_epochs=50 loss=-18.75533634 lr=9.8586242e-05 elapsed=16:53:03
+2026-08-08T01:14:11+00:00 event=evaluation_start task=7 episodes=20
+2026-08-08T01:16:41+00:00 event=evaluation_success task=7 episodes=20 successes=20 success_rate=1.000000 seconds=149.674
+2026-08-08T01:16:41+00:00 event=checkpoint_save task=7 epoch=5 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task6_model.pth
+2026-08-08T01:18:15+00:00 event=epoch task=7 epoch=6 total_epochs=50 loss=-19.10874614 lr=9.7797543e-05 elapsed=16:57:07
+2026-08-08T01:19:49+00:00 event=epoch task=7 epoch=7 total_epochs=50 loss=-19.45144216 lr=9.6839942e-05 elapsed=16:58:42
+2026-08-08T01:21:24+00:00 event=epoch task=7 epoch=8 total_epochs=50 loss=-19.70465256 lr=9.5717217e-05 elapsed=17:00:16
+2026-08-08T01:22:57+00:00 event=epoch task=7 epoch=9 total_epochs=50 loss=-19.98997027 lr=9.4433801e-05 elapsed=17:01:50
+2026-08-08T01:24:30+00:00 event=epoch task=7 epoch=10 total_epochs=50 loss=-20.25968608 lr=9.2994757e-05 elapsed=17:03:23
+2026-08-08T01:24:30+00:00 event=evaluation_start task=7 episodes=20
+2026-08-08T01:30:22+00:00 event=evaluation_success task=7 episodes=20 successes=18 success_rate=0.900000 seconds=352.002
+2026-08-08T01:31:57+00:00 event=epoch task=7 epoch=11 total_epochs=50 loss=-20.47995205 lr=9.1405765e-05 elapsed=17:10:50
+2026-08-08T01:33:32+00:00 event=epoch task=7 epoch=12 total_epochs=50 loss=-20.71660694 lr=8.9673096e-05 elapsed=17:12:25
+2026-08-08T01:35:07+00:00 event=epoch task=7 epoch=13 total_epochs=50 loss=-20.92236553 lr=8.7803588e-05 elapsed=17:13:59
+2026-08-08T01:36:41+00:00 event=epoch task=7 epoch=14 total_epochs=50 loss=-21.09557545 lr=8.580462e-05 elapsed=17:15:33
+2026-08-08T01:38:15+00:00 event=epoch task=7 epoch=15 total_epochs=50 loss=-21.29357972 lr=8.368408e-05 elapsed=17:17:07
+2026-08-08T01:38:15+00:00 event=evaluation_start task=7 episodes=20
+2026-08-08T01:44:08+00:00 event=evaluation_success task=7 episodes=20 successes=18 success_rate=0.900000 seconds=353.278
+2026-08-08T01:45:42+00:00 event=epoch task=7 epoch=16 total_epochs=50 loss=-21.49620690 lr=8.1450336e-05 elapsed=17:24:34
+2026-08-08T01:47:15+00:00 event=epoch task=7 epoch=17 total_epochs=50 loss=-21.74309394 lr=7.9112206e-05 elapsed=17:26:08
+2026-08-08T01:48:49+00:00 event=epoch task=7 epoch=18 total_epochs=50 loss=-21.88952442 lr=7.6678915e-05 elapsed=17:27:42
+2026-08-08T01:50:24+00:00 event=epoch task=7 epoch=19 total_epochs=50 loss=-22.03747166 lr=7.4160068e-05 elapsed=17:29:16
+2026-08-08T01:51:58+00:00 event=epoch task=7 epoch=20 total_epochs=50 loss=-22.22096214 lr=7.1565605e-05 elapsed=17:30:50
+2026-08-08T01:51:58+00:00 event=evaluation_start task=7 episodes=20
+2026-08-08T01:57:51+00:00 event=evaluation_success task=7 episodes=20 successes=18 success_rate=0.900000 seconds=352.872
+2026-08-08T01:59:25+00:00 event=epoch task=7 epoch=21 total_epochs=50 loss=-22.38437602 lr=6.8905765e-05 elapsed=17:38:18
+2026-08-08T02:00:59+00:00 event=epoch task=7 epoch=22 total_epochs=50 loss=-22.51713480 lr=6.6191045e-05 elapsed=17:39:52
+2026-08-08T02:02:32+00:00 event=epoch task=7 epoch=23 total_epochs=50 loss=-22.70008516 lr=6.3432159e-05 elapsed=17:41:25
+2026-08-08T02:04:06+00:00 event=epoch task=7 epoch=24 total_epochs=50 loss=-22.82253765 lr=6.0639996e-05 elapsed=17:42:58
+2026-08-08T02:05:39+00:00 event=epoch task=7 epoch=25 total_epochs=50 loss=-22.97406225 lr=5.7825573e-05 elapsed=17:44:32
+2026-08-08T02:05:39+00:00 event=evaluation_start task=7 episodes=20
+2026-08-08T02:11:39+00:00 event=evaluation_success task=7 episodes=20 successes=16 success_rate=0.800000 seconds=360.076
+2026-08-08T02:13:13+00:00 event=epoch task=7 epoch=26 total_epochs=50 loss=-23.07316137 lr=5.5e-05 elapsed=17:52:05
+2026-08-08T02:14:46+00:00 event=epoch task=7 epoch=27 total_epochs=50 loss=-23.23519256 lr=5.2174427e-05 elapsed=17:53:39
+2026-08-08T02:16:21+00:00 event=epoch task=7 epoch=28 total_epochs=50 loss=-23.36193366 lr=4.9360004e-05 elapsed=17:55:13
+2026-08-08T02:17:55+00:00 event=epoch task=7 epoch=29 total_epochs=50 loss=-23.45591001 lr=4.6567841e-05 elapsed=17:56:48
+2026-08-08T02:19:30+00:00 event=epoch task=7 epoch=30 total_epochs=50 loss=-23.56778928 lr=4.3808955e-05 elapsed=17:58:22
+2026-08-08T02:19:30+00:00 event=evaluation_start task=7 episodes=20
+2026-08-08T02:25:25+00:00 event=evaluation_success task=7 episodes=20 successes=19 success_rate=0.950000 seconds=355.066
+2026-08-08T02:26:58+00:00 event=epoch task=7 epoch=31 total_epochs=50 loss=-23.66912052 lr=4.1094235e-05 elapsed=18:05:51
+2026-08-08T02:28:32+00:00 event=epoch task=7 epoch=32 total_epochs=50 loss=-23.78233793 lr=3.8434395e-05 elapsed=18:07:24
+2026-08-08T02:30:05+00:00 event=epoch task=7 epoch=33 total_epochs=50 loss=-23.89856339 lr=3.5839932e-05 elapsed=18:08:58
+2026-08-08T02:31:39+00:00 event=epoch task=7 epoch=34 total_epochs=50 loss=-24.01148803 lr=3.3321085e-05 elapsed=18:10:31
+2026-08-08T02:33:13+00:00 event=epoch task=7 epoch=35 total_epochs=50 loss=-24.07627417 lr=3.0887794e-05 elapsed=18:12:05
+2026-08-08T02:33:13+00:00 event=evaluation_start task=7 episodes=20
+2026-08-08T02:39:06+00:00 event=evaluation_success task=7 episodes=20 successes=18 success_rate=0.900000 seconds=353.607
+2026-08-08T02:40:40+00:00 event=epoch task=7 epoch=36 total_epochs=50 loss=-24.19730222 lr=2.8549664e-05 elapsed=18:19:32
+2026-08-08T02:42:13+00:00 event=epoch task=7 epoch=37 total_epochs=50 loss=-24.27174579 lr=2.631592e-05 elapsed=18:21:06
+2026-08-08T02:43:47+00:00 event=epoch task=7 epoch=38 total_epochs=50 loss=-24.35961477 lr=2.419538e-05 elapsed=18:22:39
+2026-08-08T02:45:20+00:00 event=epoch task=7 epoch=39 total_epochs=50 loss=-24.42005121 lr=2.2196412e-05 elapsed=18:24:12
+2026-08-08T02:46:53+00:00 event=epoch task=7 epoch=40 total_epochs=50 loss=-24.48747032 lr=2.0326904e-05 elapsed=18:25:46
+2026-08-08T02:46:53+00:00 event=evaluation_start task=7 episodes=20
+2026-08-08T02:52:45+00:00 event=evaluation_success task=7 episodes=20 successes=15 success_rate=0.750000 seconds=351.989
+2026-08-08T02:54:20+00:00 event=epoch task=7 epoch=41 total_epochs=50 loss=-24.56083360 lr=1.8594235e-05 elapsed=18:33:12
+2026-08-08T02:55:54+00:00 event=epoch task=7 epoch=42 total_epochs=50 loss=-24.61815337 lr=1.7005243e-05 elapsed=18:34:47
+2026-08-08T02:57:28+00:00 event=epoch task=7 epoch=43 total_epochs=50 loss=-24.66266796 lr=1.5566199e-05 elapsed=18:36:20
+2026-08-08T02:59:01+00:00 event=epoch task=7 epoch=44 total_epochs=50 loss=-24.72627179 lr=1.4282783e-05 elapsed=18:37:53
+2026-08-08T03:00:34+00:00 event=epoch task=7 epoch=45 total_epochs=50 loss=-24.79698865 lr=1.3160058e-05 elapsed=18:39:27
+2026-08-08T03:00:34+00:00 event=evaluation_start task=7 episodes=20
+2026-08-08T03:06:27+00:00 event=evaluation_success task=7 episodes=20 successes=19 success_rate=0.950000 seconds=352.829
+2026-08-08T03:08:01+00:00 event=epoch task=7 epoch=46 total_epochs=50 loss=-24.82630022 lr=1.2202457e-05 elapsed=18:46:53
+2026-08-08T03:09:34+00:00 event=epoch task=7 epoch=47 total_epochs=50 loss=-24.85261846 lr=1.1413758e-05 elapsed=18:48:26
+2026-08-08T03:11:07+00:00 event=epoch task=7 epoch=48 total_epochs=50 loss=-24.89759735 lr=1.0797074e-05 elapsed=18:49:59
+2026-08-08T03:12:40+00:00 event=epoch task=7 epoch=49 total_epochs=50 loss=-24.91410946 lr=1.0354838e-05 elapsed=18:51:33
+2026-08-08T03:14:14+00:00 event=epoch task=7 epoch=50 total_epochs=50 loss=-24.94227694 lr=1.0088797e-05 elapsed=18:53:06
+2026-08-08T03:14:14+00:00 event=evaluation_start task=7 episodes=20
+2026-08-08T03:20:07+00:00 event=evaluation_success task=7 episodes=20 successes=18 success_rate=0.900000 seconds=353.411
+2026-08-08T03:26:38+00:00 event=evaluation_start task=1 episodes=20
+2026-08-08T03:32:19+00:00 event=evaluation_success task=1 episodes=20 successes=0 success_rate=0.000000 seconds=341.178
+2026-08-08T03:32:19+00:00 event=evaluation_start task=2 episodes=20
+2026-08-08T03:38:16+00:00 event=evaluation_success task=2 episodes=20 successes=0 success_rate=0.000000 seconds=356.509
+2026-08-08T03:38:16+00:00 event=evaluation_start task=3 episodes=20
+2026-08-08T03:44:03+00:00 event=evaluation_success task=3 episodes=20 successes=0 success_rate=0.000000 seconds=347.273
+2026-08-08T03:44:03+00:00 event=evaluation_start task=4 episodes=20
+2026-08-08T03:49:55+00:00 event=evaluation_success task=4 episodes=20 successes=0 success_rate=0.000000 seconds=351.862
+2026-08-08T03:49:55+00:00 event=evaluation_start task=5 episodes=20
+2026-08-08T03:55:54+00:00 event=evaluation_success task=5 episodes=20 successes=0 success_rate=0.000000 seconds=359.128
+2026-08-08T03:55:54+00:00 event=evaluation_start task=6 episodes=20
+2026-08-08T04:01:49+00:00 event=evaluation_success task=6 episodes=20 successes=0 success_rate=0.000000 seconds=355.501
+2026-08-08T04:01:49+00:00 event=evaluation_start task=7 episodes=20
+2026-08-08T04:07:48+00:00 event=evaluation_success task=7 episodes=20 successes=15 success_rate=0.750000 seconds=358.687
+2026-08-08T04:07:48+00:00 event=checkpoint_save task=7 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/result.pt
+2026-08-08T04:07:48+00:00 event=task_complete task=7 training_seconds=8466.833 evaluation_seconds=2860.814 success_rate=0.750000 elapsed_seconds=71188.597
+2026-08-08T04:07:48+00:00 event=task_start task=8 total_tasks=10
+2026-08-08T04:09:05+00:00 event=epoch task=8 epoch=0 total_epochs=50 loss=12.59742762 lr=0.0001 elapsed=19:47:57
+2026-08-08T04:09:05+00:00 event=evaluation_start task=8 episodes=20
+2026-08-08T04:14:50+00:00 event=evaluation_success task=8 episodes=20 successes=0 success_rate=0.000000 seconds=345.577
+2026-08-08T04:14:50+00:00 event=checkpoint_save task=8 epoch=0 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task7_model.pth
+2026-08-08T04:16:36+00:00 event=epoch task=8 epoch=1 total_epochs=50 loss=-15.40713740 lr=0.0001 elapsed=19:55:28
+2026-08-08T04:18:21+00:00 event=epoch task=8 epoch=2 total_epochs=50 loss=-16.91132339 lr=9.9911203e-05 elapsed=19:57:14
+2026-08-08T04:20:08+00:00 event=epoch task=8 epoch=3 total_epochs=50 loss=-17.47293607 lr=9.9645162e-05 elapsed=19:59:00
+2026-08-08T04:21:54+00:00 event=epoch task=8 epoch=4 total_epochs=50 loss=-17.89998317 lr=9.9202926e-05 elapsed=20:00:46
+2026-08-08T04:23:40+00:00 event=epoch task=8 epoch=5 total_epochs=50 loss=-18.34732103 lr=9.8586242e-05 elapsed=20:02:32
+2026-08-08T04:23:40+00:00 event=evaluation_start task=8 episodes=20
+2026-08-08T04:30:00+00:00 event=evaluation_success task=8 episodes=20 successes=15 success_rate=0.750000 seconds=380.694
+2026-08-08T04:30:00+00:00 event=checkpoint_save task=8 epoch=5 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task7_model.pth
+2026-08-08T04:31:41+00:00 event=epoch task=8 epoch=6 total_epochs=50 loss=-18.75303670 lr=9.7797543e-05 elapsed=20:10:33
+2026-08-08T04:33:21+00:00 event=epoch task=8 epoch=7 total_epochs=50 loss=-19.10556659 lr=9.6839942e-05 elapsed=20:12:14
+2026-08-08T04:35:02+00:00 event=epoch task=8 epoch=8 total_epochs=50 loss=-19.42258642 lr=9.5717217e-05 elapsed=20:13:54
+2026-08-08T04:36:42+00:00 event=epoch task=8 epoch=9 total_epochs=50 loss=-19.74479001 lr=9.4433801e-05 elapsed=20:15:35
+2026-08-08T04:38:24+00:00 event=epoch task=8 epoch=10 total_epochs=50 loss=-20.08191396 lr=9.2994757e-05 elapsed=20:17:16
+2026-08-08T04:38:24+00:00 event=evaluation_start task=8 episodes=20
+2026-08-08T04:44:49+00:00 event=evaluation_success task=8 episodes=20 successes=18 success_rate=0.900000 seconds=384.994
+2026-08-08T04:44:49+00:00 event=checkpoint_save task=8 epoch=10 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task7_model.pth
+2026-08-08T04:46:36+00:00 event=epoch task=8 epoch=11 total_epochs=50 loss=-20.31906008 lr=9.1405765e-05 elapsed=20:25:28
+2026-08-08T04:48:22+00:00 event=epoch task=8 epoch=12 total_epochs=50 loss=-20.58824650 lr=8.9673096e-05 elapsed=20:27:14
+2026-08-08T04:50:07+00:00 event=epoch task=8 epoch=13 total_epochs=50 loss=-20.74181698 lr=8.7803588e-05 elapsed=20:28:59
+2026-08-08T04:51:52+00:00 event=epoch task=8 epoch=14 total_epochs=50 loss=-21.08401457 lr=8.580462e-05 elapsed=20:30:44
+2026-08-08T04:53:37+00:00 event=epoch task=8 epoch=15 total_epochs=50 loss=-21.27640868 lr=8.368408e-05 elapsed=20:32:30
+2026-08-08T04:53:37+00:00 event=evaluation_start task=8 episodes=20
+2026-08-08T05:00:05+00:00 event=evaluation_success task=8 episodes=20 successes=16 success_rate=0.800000 seconds=387.688
+2026-08-08T05:01:50+00:00 event=epoch task=8 epoch=16 total_epochs=50 loss=-21.44398296 lr=8.1450336e-05 elapsed=20:40:43
+2026-08-08T05:03:36+00:00 event=epoch task=8 epoch=17 total_epochs=50 loss=-21.62150232 lr=7.9112206e-05 elapsed=20:42:28
+2026-08-08T05:05:21+00:00 event=epoch task=8 epoch=18 total_epochs=50 loss=-21.81645834 lr=7.6678915e-05 elapsed=20:44:14
+2026-08-08T05:07:08+00:00 event=epoch task=8 epoch=19 total_epochs=50 loss=-22.06779744 lr=7.4160068e-05 elapsed=20:46:00
+2026-08-08T05:08:55+00:00 event=epoch task=8 epoch=20 total_epochs=50 loss=-22.21750118 lr=7.1565605e-05 elapsed=20:47:47
+2026-08-08T05:08:55+00:00 event=evaluation_start task=8 episodes=20
+2026-08-08T05:15:20+00:00 event=evaluation_success task=8 episodes=20 successes=17 success_rate=0.850000 seconds=385.745
+2026-08-08T05:17:05+00:00 event=epoch task=8 epoch=21 total_epochs=50 loss=-22.40309173 lr=6.8905765e-05 elapsed=20:55:58
+2026-08-08T05:18:51+00:00 event=epoch task=8 epoch=22 total_epochs=50 loss=-22.55297999 lr=6.6191045e-05 elapsed=20:57:43
+2026-08-08T05:20:36+00:00 event=epoch task=8 epoch=23 total_epochs=50 loss=-22.71777116 lr=6.3432159e-05 elapsed=20:59:28
+2026-08-08T05:22:21+00:00 event=epoch task=8 epoch=24 total_epochs=50 loss=-22.82396061 lr=6.0639996e-05 elapsed=21:01:14
+2026-08-08T05:24:06+00:00 event=epoch task=8 epoch=25 total_epochs=50 loss=-22.97786448 lr=5.7825573e-05 elapsed=21:02:59
+2026-08-08T05:24:06+00:00 event=evaluation_start task=8 episodes=20
+2026-08-08T05:30:41+00:00 event=evaluation_success task=8 episodes=20 successes=15 success_rate=0.750000 seconds=395.140
+2026-08-08T05:32:27+00:00 event=epoch task=8 epoch=26 total_epochs=50 loss=-23.18295335 lr=5.5e-05 elapsed=21:11:19
+2026-08-08T05:34:13+00:00 event=epoch task=8 epoch=27 total_epochs=50 loss=-23.28647096 lr=5.2174427e-05 elapsed=21:13:05
+2026-08-08T05:35:58+00:00 event=epoch task=8 epoch=28 total_epochs=50 loss=-23.44261818 lr=4.9360004e-05 elapsed=21:14:51
+2026-08-08T05:37:44+00:00 event=epoch task=8 epoch=29 total_epochs=50 loss=-23.53481700 lr=4.6567841e-05 elapsed=21:16:36
+2026-08-08T05:39:29+00:00 event=epoch task=8 epoch=30 total_epochs=50 loss=-23.67644620 lr=4.3808955e-05 elapsed=21:18:21
+2026-08-08T05:39:29+00:00 event=evaluation_start task=8 episodes=20
+2026-08-08T05:45:56+00:00 event=evaluation_success task=8 episodes=20 successes=11 success_rate=0.550000 seconds=387.288
+2026-08-08T05:47:41+00:00 event=epoch task=8 epoch=31 total_epochs=50 loss=-23.80304742 lr=4.1094235e-05 elapsed=21:26:33
+2026-08-08T05:49:26+00:00 event=epoch task=8 epoch=32 total_epochs=50 loss=-23.87946565 lr=3.8434395e-05 elapsed=21:28:18
+2026-08-08T05:51:11+00:00 event=epoch task=8 epoch=33 total_epochs=50 loss=-24.04389836 lr=3.5839932e-05 elapsed=21:30:03
+2026-08-08T05:52:57+00:00 event=epoch task=8 epoch=34 total_epochs=50 loss=-24.15783295 lr=3.3321085e-05 elapsed=21:31:49
+2026-08-08T05:54:44+00:00 event=epoch task=8 epoch=35 total_epochs=50 loss=-24.21590542 lr=3.0887794e-05 elapsed=21:33:36
+2026-08-08T05:54:44+00:00 event=evaluation_start task=8 episodes=20
+2026-08-08T06:01:15+00:00 event=evaluation_success task=8 episodes=20 successes=18 success_rate=0.900000 seconds=391.704
+2026-08-08T06:03:02+00:00 event=epoch task=8 epoch=36 total_epochs=50 loss=-24.32952514 lr=2.8549664e-05 elapsed=21:41:54
+2026-08-08T06:04:48+00:00 event=epoch task=8 epoch=37 total_epochs=50 loss=-24.38531905 lr=2.631592e-05 elapsed=21:43:41
+2026-08-08T06:06:34+00:00 event=epoch task=8 epoch=38 total_epochs=50 loss=-24.50110610 lr=2.419538e-05 elapsed=21:45:27
+2026-08-08T06:08:20+00:00 event=epoch task=8 epoch=39 total_epochs=50 loss=-24.58052941 lr=2.2196412e-05 elapsed=21:47:13
+2026-08-08T06:10:06+00:00 event=epoch task=8 epoch=40 total_epochs=50 loss=-24.64502427 lr=2.0326904e-05 elapsed=21:48:58
+2026-08-08T06:10:06+00:00 event=evaluation_start task=8 episodes=20
+2026-08-08T06:16:43+00:00 event=evaluation_success task=8 episodes=20 successes=15 success_rate=0.750000 seconds=396.943
+2026-08-08T06:18:23+00:00 event=epoch task=8 epoch=41 total_epochs=50 loss=-24.70828663 lr=1.8594235e-05 elapsed=21:57:15
+2026-08-08T06:20:04+00:00 event=epoch task=8 epoch=42 total_epochs=50 loss=-24.77398683 lr=1.7005243e-05 elapsed=21:58:56
+2026-08-08T06:21:44+00:00 event=epoch task=8 epoch=43 total_epochs=50 loss=-24.81855059 lr=1.5566199e-05 elapsed=22:00:37
+2026-08-08T06:23:26+00:00 event=epoch task=8 epoch=44 total_epochs=50 loss=-24.90489250 lr=1.4282783e-05 elapsed=22:02:19
+2026-08-08T06:25:08+00:00 event=epoch task=8 epoch=45 total_epochs=50 loss=-24.93190084 lr=1.3160058e-05 elapsed=22:04:00
+2026-08-08T06:25:08+00:00 event=evaluation_start task=8 episodes=20
+2026-08-08T06:31:45+00:00 event=evaluation_success task=8 episodes=20 successes=14 success_rate=0.700000 seconds=397.293
+2026-08-08T06:33:32+00:00 event=epoch task=8 epoch=46 total_epochs=50 loss=-24.97248714 lr=1.2202457e-05 elapsed=22:12:25
+2026-08-08T06:35:19+00:00 event=epoch task=8 epoch=47 total_epochs=50 loss=-25.02668953 lr=1.1413758e-05 elapsed=22:14:12
+2026-08-08T06:37:06+00:00 event=epoch task=8 epoch=48 total_epochs=50 loss=-25.06091020 lr=1.0797074e-05 elapsed=22:15:58
+2026-08-08T06:38:52+00:00 event=epoch task=8 epoch=49 total_epochs=50 loss=-25.09030328 lr=1.0354838e-05 elapsed=22:17:45
+2026-08-08T06:40:38+00:00 event=epoch task=8 epoch=50 total_epochs=50 loss=-25.10454971 lr=1.0088797e-05 elapsed=22:19:31
+2026-08-08T06:40:38+00:00 event=evaluation_start task=8 episodes=20
+2026-08-08T06:47:10+00:00 event=evaluation_success task=8 episodes=20 successes=16 success_rate=0.800000 seconds=391.176
+2026-08-08T06:54:41+00:00 event=evaluation_start task=1 episodes=20
+2026-08-08T07:00:49+00:00 event=evaluation_success task=1 episodes=20 successes=0 success_rate=0.000000 seconds=368.384
+2026-08-08T07:00:49+00:00 event=evaluation_start task=2 episodes=20
+2026-08-08T07:06:58+00:00 event=evaluation_success task=2 episodes=20 successes=0 success_rate=0.000000 seconds=368.038
+2026-08-08T07:06:58+00:00 event=evaluation_start task=3 episodes=20
+2026-08-08T07:13:09+00:00 event=evaluation_success task=3 episodes=20 successes=0 success_rate=0.000000 seconds=371.055
+2026-08-08T07:13:09+00:00 event=evaluation_start task=4 episodes=20
+2026-08-08T07:19:30+00:00 event=evaluation_success task=4 episodes=20 successes=0 success_rate=0.000000 seconds=381.069
+2026-08-08T07:19:30+00:00 event=evaluation_start task=5 episodes=20
+2026-08-08T07:25:53+00:00 event=evaluation_success task=5 episodes=20 successes=0 success_rate=0.000000 seconds=383.430
+2026-08-08T07:25:53+00:00 event=evaluation_start task=6 episodes=20
+2026-08-08T07:32:06+00:00 event=evaluation_success task=6 episodes=20 successes=0 success_rate=0.000000 seconds=373.103
+2026-08-08T07:32:06+00:00 event=evaluation_start task=7 episodes=20
+2026-08-08T07:38:38+00:00 event=evaluation_success task=7 episodes=20 successes=0 success_rate=0.000000 seconds=391.617
+2026-08-08T07:38:38+00:00 event=evaluation_start task=8 episodes=20
+2026-08-08T07:45:05+00:00 event=evaluation_success task=8 episodes=20 successes=19 success_rate=0.950000 seconds=387.509
+2026-08-08T07:45:05+00:00 event=checkpoint_save task=8 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/result.pt
+2026-08-08T07:45:05+00:00 event=task_complete task=8 training_seconds=9561.754 evaluation_seconds=3475.577 success_rate=0.950000 elapsed_seconds=84225.930
+2026-08-08T07:45:05+00:00 event=task_start task=9 total_tasks=10
+2026-08-08T07:46:11+00:00 event=epoch task=9 epoch=0 total_epochs=50 loss=54.03168061 lr=0.0001 elapsed=23:25:03
+2026-08-08T07:46:11+00:00 event=evaluation_start task=9 episodes=20
+2026-08-08T07:52:15+00:00 event=evaluation_success task=9 episodes=20 successes=0 success_rate=0.000000 seconds=364.710
+2026-08-08T07:52:15+00:00 event=checkpoint_save task=9 epoch=0 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task8_model.pth
+2026-08-08T07:53:45+00:00 event=epoch task=9 epoch=1 total_epochs=50 loss=-13.26949081 lr=0.0001 elapsed=23:32:38
+2026-08-08T07:55:15+00:00 event=epoch task=9 epoch=2 total_epochs=50 loss=-15.88759635 lr=9.9911203e-05 elapsed=23:34:07
+2026-08-08T07:56:45+00:00 event=epoch task=9 epoch=3 total_epochs=50 loss=-16.52047150 lr=9.9645162e-05 elapsed=23:35:37
+2026-08-08T07:58:14+00:00 event=epoch task=9 epoch=4 total_epochs=50 loss=-17.00687523 lr=9.9202926e-05 elapsed=23:37:07
+2026-08-08T07:59:44+00:00 event=epoch task=9 epoch=5 total_epochs=50 loss=-17.43969585 lr=9.8586242e-05 elapsed=23:38:36
+2026-08-08T07:59:44+00:00 event=evaluation_start task=9 episodes=20
+2026-08-08T08:06:07+00:00 event=evaluation_success task=9 episodes=20 successes=17 success_rate=0.850000 seconds=383.047
+2026-08-08T08:06:07+00:00 event=checkpoint_save task=9 epoch=5 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task8_model.pth
+2026-08-08T08:07:37+00:00 event=epoch task=9 epoch=6 total_epochs=50 loss=-17.73916188 lr=9.7797543e-05 elapsed=23:46:29
+2026-08-08T08:09:07+00:00 event=epoch task=9 epoch=7 total_epochs=50 loss=-18.03045640 lr=9.6839942e-05 elapsed=23:47:59
+2026-08-08T08:10:37+00:00 event=epoch task=9 epoch=8 total_epochs=50 loss=-18.28783366 lr=9.5717217e-05 elapsed=23:49:29
+2026-08-08T08:12:06+00:00 event=epoch task=9 epoch=9 total_epochs=50 loss=-18.61884929 lr=9.4433801e-05 elapsed=23:50:59
+2026-08-08T08:13:35+00:00 event=epoch task=9 epoch=10 total_epochs=50 loss=-18.91875154 lr=9.2994757e-05 elapsed=23:52:28
+2026-08-08T08:13:35+00:00 event=evaluation_start task=9 episodes=20
+2026-08-08T08:19:59+00:00 event=evaluation_success task=9 episodes=20 successes=14 success_rate=0.700000 seconds=383.462
+2026-08-08T08:21:28+00:00 event=epoch task=9 epoch=11 total_epochs=50 loss=-19.03710180 lr=9.1405765e-05 elapsed=24:00:20
+2026-08-08T08:22:56+00:00 event=epoch task=9 epoch=12 total_epochs=50 loss=-19.31575968 lr=8.9673096e-05 elapsed=24:01:49
+2026-08-08T08:24:25+00:00 event=epoch task=9 epoch=13 total_epochs=50 loss=-19.55723913 lr=8.7803588e-05 elapsed=24:03:17
+2026-08-08T08:25:54+00:00 event=epoch task=9 epoch=14 total_epochs=50 loss=-19.66304119 lr=8.580462e-05 elapsed=24:04:46
+2026-08-08T08:27:22+00:00 event=epoch task=9 epoch=15 total_epochs=50 loss=-20.09107263 lr=8.368408e-05 elapsed=24:06:14
+2026-08-08T08:27:22+00:00 event=evaluation_start task=9 episodes=20
+2026-08-08T08:33:40+00:00 event=evaluation_success task=9 episodes=20 successes=14 success_rate=0.700000 seconds=377.717
+2026-08-08T08:35:04+00:00 event=epoch task=9 epoch=16 total_epochs=50 loss=-20.10179338 lr=8.1450336e-05 elapsed=24:13:57
+2026-08-08T08:36:29+00:00 event=epoch task=9 epoch=17 total_epochs=50 loss=-20.33130671 lr=7.9112206e-05 elapsed=24:15:22
+2026-08-08T08:37:55+00:00 event=epoch task=9 epoch=18 total_epochs=50 loss=-20.44135175 lr=7.6678915e-05 elapsed=24:16:47
+2026-08-08T08:39:21+00:00 event=epoch task=9 epoch=19 total_epochs=50 loss=-20.64581365 lr=7.4160068e-05 elapsed=24:18:13
+2026-08-08T08:40:46+00:00 event=epoch task=9 epoch=20 total_epochs=50 loss=-20.77461834 lr=7.1565605e-05 elapsed=24:19:39
+2026-08-08T08:40:46+00:00 event=evaluation_start task=9 episodes=20
+2026-08-08T08:47:06+00:00 event=evaluation_success task=9 episodes=20 successes=13 success_rate=0.650000 seconds=380.035
+2026-08-08T08:48:36+00:00 event=epoch task=9 epoch=21 total_epochs=50 loss=-20.94719739 lr=6.8905765e-05 elapsed=24:27:28
+2026-08-08T08:50:05+00:00 event=epoch task=9 epoch=22 total_epochs=50 loss=-21.10316725 lr=6.6191045e-05 elapsed=24:28:58
+2026-08-08T08:51:34+00:00 event=epoch task=9 epoch=23 total_epochs=50 loss=-21.15288892 lr=6.3432159e-05 elapsed=24:30:27
+2026-08-08T08:53:03+00:00 event=epoch task=9 epoch=24 total_epochs=50 loss=-21.35547205 lr=6.0639996e-05 elapsed=24:31:55
+2026-08-08T08:54:32+00:00 event=epoch task=9 epoch=25 total_epochs=50 loss=-21.54084885 lr=5.7825573e-05 elapsed=24:33:24
+2026-08-08T08:54:32+00:00 event=evaluation_start task=9 episodes=20
+2026-08-08T09:00:53+00:00 event=evaluation_success task=9 episodes=20 successes=12 success_rate=0.600000 seconds=381.583
+2026-08-08T09:02:22+00:00 event=epoch task=9 epoch=26 total_epochs=50 loss=-21.64014610 lr=5.5e-05 elapsed=24:41:14
+2026-08-08T09:03:51+00:00 event=epoch task=9 epoch=27 total_epochs=50 loss=-21.76955143 lr=5.2174427e-05 elapsed=24:42:43
+2026-08-08T09:05:19+00:00 event=epoch task=9 epoch=28 total_epochs=50 loss=-21.80781792 lr=4.9360004e-05 elapsed=24:44:11
+2026-08-08T09:06:48+00:00 event=epoch task=9 epoch=29 total_epochs=50 loss=-22.02952759 lr=4.6567841e-05 elapsed=24:45:40
+2026-08-08T09:08:16+00:00 event=epoch task=9 epoch=30 total_epochs=50 loss=-22.07053002 lr=4.3808955e-05 elapsed=24:47:09
+2026-08-08T09:08:16+00:00 event=evaluation_start task=9 episodes=20
+2026-08-08T09:14:42+00:00 event=evaluation_success task=9 episodes=20 successes=18 success_rate=0.900000 seconds=386.155
+2026-08-08T09:14:43+00:00 event=checkpoint_save task=9 epoch=30 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task8_model.pth
+2026-08-08T09:16:11+00:00 event=epoch task=9 epoch=31 total_epochs=50 loss=-22.14239256 lr=4.1094235e-05 elapsed=24:55:04
+2026-08-08T09:17:41+00:00 event=epoch task=9 epoch=32 total_epochs=50 loss=-22.24766807 lr=3.8434395e-05 elapsed=24:56:33
+2026-08-08T09:19:11+00:00 event=epoch task=9 epoch=33 total_epochs=50 loss=-22.38796673 lr=3.5839932e-05 elapsed=24:58:03
+2026-08-08T09:20:40+00:00 event=epoch task=9 epoch=34 total_epochs=50 loss=-22.46252034 lr=3.3321085e-05 elapsed=24:59:32
+2026-08-08T09:22:08+00:00 event=epoch task=9 epoch=35 total_epochs=50 loss=-22.54599587 lr=3.0887794e-05 elapsed=25:01:01
+2026-08-08T09:22:08+00:00 event=evaluation_start task=9 episodes=20
+2026-08-08T09:28:29+00:00 event=evaluation_success task=9 episodes=20 successes=17 success_rate=0.850000 seconds=380.463
+2026-08-08T09:29:58+00:00 event=epoch task=9 epoch=36 total_epochs=50 loss=-22.66631967 lr=2.8549664e-05 elapsed=25:08:51
+2026-08-08T09:31:27+00:00 event=epoch task=9 epoch=37 total_epochs=50 loss=-22.75264495 lr=2.631592e-05 elapsed=25:10:19
+2026-08-08T09:32:55+00:00 event=epoch task=9 epoch=38 total_epochs=50 loss=-22.79646100 lr=2.419538e-05 elapsed=25:11:48
+2026-08-08T09:34:24+00:00 event=epoch task=9 epoch=39 total_epochs=50 loss=-22.88840444 lr=2.2196412e-05 elapsed=25:13:16
+2026-08-08T09:35:53+00:00 event=epoch task=9 epoch=40 total_epochs=50 loss=-22.91290465 lr=2.0326904e-05 elapsed=25:14:46
+2026-08-08T09:35:53+00:00 event=evaluation_start task=9 episodes=20
+2026-08-08T09:42:15+00:00 event=evaluation_success task=9 episodes=20 successes=15 success_rate=0.750000 seconds=381.805
+2026-08-08T09:43:44+00:00 event=epoch task=9 epoch=41 total_epochs=50 loss=-22.98482416 lr=1.8594235e-05 elapsed=25:22:37
+2026-08-08T09:45:13+00:00 event=epoch task=9 epoch=42 total_epochs=50 loss=-23.04878878 lr=1.7005243e-05 elapsed=25:24:06
+2026-08-08T09:46:42+00:00 event=epoch task=9 epoch=43 total_epochs=50 loss=-23.12673361 lr=1.5566199e-05 elapsed=25:25:34
+2026-08-08T09:48:10+00:00 event=epoch task=9 epoch=44 total_epochs=50 loss=-23.11214264 lr=1.4282783e-05 elapsed=25:27:03
+2026-08-08T09:49:39+00:00 event=epoch task=9 epoch=45 total_epochs=50 loss=-23.17543518 lr=1.3160058e-05 elapsed=25:28:31
+2026-08-08T09:49:39+00:00 event=evaluation_start task=9 episodes=20
+2026-08-08T09:56:04+00:00 event=evaluation_success task=9 episodes=20 successes=18 success_rate=0.900000 seconds=385.375
+2026-08-08T09:57:33+00:00 event=epoch task=9 epoch=46 total_epochs=50 loss=-23.25960011 lr=1.2202457e-05 elapsed=25:36:26
+2026-08-08T09:59:02+00:00 event=epoch task=9 epoch=47 total_epochs=50 loss=-23.30951405 lr=1.1413758e-05 elapsed=25:37:54
+2026-08-08T10:00:30+00:00 event=epoch task=9 epoch=48 total_epochs=50 loss=-23.28793205 lr=1.0797074e-05 elapsed=25:39:23
+2026-08-08T10:01:59+00:00 event=epoch task=9 epoch=49 total_epochs=50 loss=-23.30812620 lr=1.0354838e-05 elapsed=25:40:51
+2026-08-08T10:03:28+00:00 event=epoch task=9 epoch=50 total_epochs=50 loss=-23.33666523 lr=1.0088797e-05 elapsed=25:42:20
+2026-08-08T10:03:28+00:00 event=evaluation_start task=9 episodes=20
+2026-08-08T10:09:50+00:00 event=evaluation_success task=9 episodes=20 successes=17 success_rate=0.850000 seconds=382.077
+2026-08-08T10:18:29+00:00 event=evaluation_start task=1 episodes=20
+2026-08-08T10:24:55+00:00 event=evaluation_success task=1 episodes=20 successes=0 success_rate=0.000000 seconds=385.470
+2026-08-08T10:24:55+00:00 event=evaluation_start task=2 episodes=20
+2026-08-08T10:31:04+00:00 event=evaluation_success task=2 episodes=20 successes=0 success_rate=0.000000 seconds=369.074
+2026-08-08T10:31:04+00:00 event=evaluation_start task=3 episodes=20
+2026-08-08T10:37:30+00:00 event=evaluation_success task=3 episodes=20 successes=0 success_rate=0.000000 seconds=386.338
+2026-08-08T10:37:30+00:00 event=evaluation_start task=4 episodes=20
+2026-08-08T10:43:50+00:00 event=evaluation_success task=4 episodes=20 successes=0 success_rate=0.000000 seconds=379.696
+2026-08-08T10:43:50+00:00 event=evaluation_start task=5 episodes=20
+2026-08-08T10:50:03+00:00 event=evaluation_success task=5 episodes=20 successes=0 success_rate=0.000000 seconds=373.224
+2026-08-08T10:50:03+00:00 event=evaluation_start task=6 episodes=20
+2026-08-08T10:56:33+00:00 event=evaluation_success task=6 episodes=20 successes=0 success_rate=0.000000 seconds=390.474
+2026-08-08T10:56:33+00:00 event=evaluation_start task=7 episodes=20
+2026-08-08T11:02:48+00:00 event=evaluation_success task=7 episodes=20 successes=0 success_rate=0.000000 seconds=374.690
+2026-08-08T11:02:48+00:00 event=evaluation_start task=8 episodes=20
+2026-08-08T11:09:04+00:00 event=evaluation_success task=8 episodes=20 successes=0 success_rate=0.000000 seconds=375.774
+2026-08-08T11:09:04+00:00 event=evaluation_start task=9 episodes=20
+2026-08-08T11:15:30+00:00 event=evaluation_success task=9 episodes=20 successes=15 success_rate=0.750000 seconds=386.600
+2026-08-08T11:15:30+00:00 event=checkpoint_save task=9 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/result.pt
+2026-08-08T11:15:30+00:00 event=task_complete task=9 training_seconds=8684.472 evaluation_seconds=3940.686 success_rate=0.750000 elapsed_seconds=96851.090
+2026-08-08T11:15:30+00:00 event=task_start task=10 total_tasks=10
+2026-08-08T11:16:46+00:00 event=epoch task=10 epoch=0 total_epochs=50 loss=62.87723809 lr=0.0001 elapsed=26:55:39
+2026-08-08T11:16:46+00:00 event=evaluation_start task=10 episodes=20
+2026-08-08T11:23:00+00:00 event=evaluation_success task=10 episodes=20 successes=0 success_rate=0.000000 seconds=373.150
+2026-08-08T11:23:00+00:00 event=checkpoint_save task=10 epoch=0 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task9_model.pth
+2026-08-08T11:24:42+00:00 event=epoch task=10 epoch=1 total_epochs=50 loss=-13.86944252 lr=0.0001 elapsed=27:03:34
+2026-08-08T11:26:24+00:00 event=epoch task=10 epoch=2 total_epochs=50 loss=-16.64319418 lr=9.9911203e-05 elapsed=27:05:17
+2026-08-08T11:28:07+00:00 event=epoch task=10 epoch=3 total_epochs=50 loss=-17.35421838 lr=9.9645162e-05 elapsed=27:07:00
+2026-08-08T11:29:51+00:00 event=epoch task=10 epoch=4 total_epochs=50 loss=-17.90230599 lr=9.9202926e-05 elapsed=27:08:43
+2026-08-08T11:31:34+00:00 event=epoch task=10 epoch=5 total_epochs=50 loss=-18.42343155 lr=9.8586242e-05 elapsed=27:10:27
+2026-08-08T11:31:34+00:00 event=evaluation_start task=10 episodes=20
+2026-08-08T11:37:49+00:00 event=evaluation_success task=10 episodes=20 successes=9 success_rate=0.450000 seconds=374.396
+2026-08-08T11:37:49+00:00 event=checkpoint_save task=10 epoch=5 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task9_model.pth
+2026-08-08T11:39:31+00:00 event=epoch task=10 epoch=6 total_epochs=50 loss=-18.85977038 lr=9.7797543e-05 elapsed=27:18:24
+2026-08-08T11:41:15+00:00 event=epoch task=10 epoch=7 total_epochs=50 loss=-19.19188683 lr=9.6839942e-05 elapsed=27:20:07
+2026-08-08T11:42:59+00:00 event=epoch task=10 epoch=8 total_epochs=50 loss=-19.56953486 lr=9.5717217e-05 elapsed=27:21:51
+2026-08-08T11:44:42+00:00 event=epoch task=10 epoch=9 total_epochs=50 loss=-19.86047334 lr=9.4433801e-05 elapsed=27:23:35
+2026-08-08T11:46:25+00:00 event=epoch task=10 epoch=10 total_epochs=50 loss=-20.14354191 lr=9.2994757e-05 elapsed=27:25:18
+2026-08-08T11:46:25+00:00 event=evaluation_start task=10 episodes=20
+2026-08-08T11:52:34+00:00 event=evaluation_success task=10 episodes=20 successes=18 success_rate=0.900000 seconds=368.667
+2026-08-08T11:52:34+00:00 event=checkpoint_save task=10 epoch=10 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/task9_model.pth
+2026-08-08T11:54:17+00:00 event=epoch task=10 epoch=11 total_epochs=50 loss=-20.42012029 lr=9.1405765e-05 elapsed=27:33:09
+2026-08-08T11:55:59+00:00 event=epoch task=10 epoch=12 total_epochs=50 loss=-20.62834973 lr=8.9673096e-05 elapsed=27:34:52
+2026-08-08T11:57:41+00:00 event=epoch task=10 epoch=13 total_epochs=50 loss=-20.84537564 lr=8.7803588e-05 elapsed=27:36:34
+2026-08-08T11:59:23+00:00 event=epoch task=10 epoch=14 total_epochs=50 loss=-21.08140649 lr=8.580462e-05 elapsed=27:38:16
+2026-08-08T12:01:06+00:00 event=epoch task=10 epoch=15 total_epochs=50 loss=-21.25611488 lr=8.368408e-05 elapsed=27:39:58
+2026-08-08T12:01:06+00:00 event=evaluation_start task=10 episodes=20
+2026-08-08T12:07:18+00:00 event=evaluation_success task=10 episodes=20 successes=12 success_rate=0.600000 seconds=372.858
+2026-08-08T12:09:02+00:00 event=epoch task=10 epoch=16 total_epochs=50 loss=-21.48500718 lr=8.1450336e-05 elapsed=27:47:54
+2026-08-08T12:10:45+00:00 event=epoch task=10 epoch=17 total_epochs=50 loss=-21.61275465 lr=7.9112206e-05 elapsed=27:49:37
+2026-08-08T12:12:28+00:00 event=epoch task=10 epoch=18 total_epochs=50 loss=-21.76828187 lr=7.6678915e-05 elapsed=27:51:20
+2026-08-08T12:14:11+00:00 event=epoch task=10 epoch=19 total_epochs=50 loss=-21.99367909 lr=7.4160068e-05 elapsed=27:53:03
+2026-08-08T12:15:54+00:00 event=epoch task=10 epoch=20 total_epochs=50 loss=-22.05473484 lr=7.1565605e-05 elapsed=27:54:46
+2026-08-08T12:15:54+00:00 event=evaluation_start task=10 episodes=20
+2026-08-08T12:21:55+00:00 event=evaluation_success task=10 episodes=20 successes=16 success_rate=0.800000 seconds=361.007
+2026-08-08T12:23:36+00:00 event=epoch task=10 epoch=21 total_epochs=50 loss=-22.24710810 lr=6.8905765e-05 elapsed=28:02:29
+2026-08-08T12:25:18+00:00 event=epoch task=10 epoch=22 total_epochs=50 loss=-22.41767736 lr=6.6191045e-05 elapsed=28:04:10
+2026-08-08T12:27:00+00:00 event=epoch task=10 epoch=23 total_epochs=50 loss=-22.60297407 lr=6.3432159e-05 elapsed=28:05:52
+2026-08-08T12:28:42+00:00 event=epoch task=10 epoch=24 total_epochs=50 loss=-22.70733627 lr=6.0639996e-05 elapsed=28:07:34
+2026-08-08T12:30:24+00:00 event=epoch task=10 epoch=25 total_epochs=50 loss=-22.89745138 lr=5.7825573e-05 elapsed=28:09:16
+2026-08-08T12:30:24+00:00 event=evaluation_start task=10 episodes=20
+2026-08-08T12:36:34+00:00 event=evaluation_success task=10 episodes=20 successes=11 success_rate=0.550000 seconds=369.953
+2026-08-08T12:38:16+00:00 event=epoch task=10 epoch=26 total_epochs=50 loss=-23.00916298 lr=5.5e-05 elapsed=28:17:08
+2026-08-08T12:39:59+00:00 event=epoch task=10 epoch=27 total_epochs=50 loss=-23.09277627 lr=5.2174427e-05 elapsed=28:18:51
+2026-08-08T12:41:41+00:00 event=epoch task=10 epoch=28 total_epochs=50 loss=-23.22058904 lr=4.9360004e-05 elapsed=28:20:33
+2026-08-08T12:43:23+00:00 event=epoch task=10 epoch=29 total_epochs=50 loss=-23.29222225 lr=4.6567841e-05 elapsed=28:22:15
+2026-08-08T12:45:06+00:00 event=epoch task=10 epoch=30 total_epochs=50 loss=-23.45425283 lr=4.3808955e-05 elapsed=28:23:59
+2026-08-08T12:45:06+00:00 event=evaluation_start task=10 episodes=20
+2026-08-08T12:51:19+00:00 event=evaluation_success task=10 episodes=20 successes=13 success_rate=0.650000 seconds=372.935
+2026-08-08T12:53:01+00:00 event=epoch task=10 epoch=31 total_epochs=50 loss=-23.55638387 lr=4.1094235e-05 elapsed=28:31:54
+2026-08-08T12:54:44+00:00 event=epoch task=10 epoch=32 total_epochs=50 loss=-23.63784520 lr=3.8434395e-05 elapsed=28:33:37
+2026-08-08T12:56:27+00:00 event=epoch task=10 epoch=33 total_epochs=50 loss=-23.73944144 lr=3.5839932e-05 elapsed=28:35:19
+2026-08-08T12:58:10+00:00 event=epoch task=10 epoch=34 total_epochs=50 loss=-23.83304422 lr=3.3321085e-05 elapsed=28:37:02
+2026-08-08T12:59:53+00:00 event=epoch task=10 epoch=35 total_epochs=50 loss=-23.95741165 lr=3.0887794e-05 elapsed=28:38:45
+2026-08-08T12:59:53+00:00 event=evaluation_start task=10 episodes=20
+2026-08-08T13:06:01+00:00 event=evaluation_success task=10 episodes=20 successes=10 success_rate=0.500000 seconds=368.248
+2026-08-08T13:07:43+00:00 event=epoch task=10 epoch=36 total_epochs=50 loss=-23.99824091 lr=2.8549664e-05 elapsed=28:46:35
+2026-08-08T13:09:26+00:00 event=epoch task=10 epoch=37 total_epochs=50 loss=-24.09378538 lr=2.631592e-05 elapsed=28:48:18
+2026-08-08T13:11:08+00:00 event=epoch task=10 epoch=38 total_epochs=50 loss=-24.15574983 lr=2.419538e-05 elapsed=28:50:01
+2026-08-08T13:12:51+00:00 event=epoch task=10 epoch=39 total_epochs=50 loss=-24.23801464 lr=2.2196412e-05 elapsed=28:51:44
+2026-08-08T13:14:34+00:00 event=epoch task=10 epoch=40 total_epochs=50 loss=-24.31653383 lr=2.0326904e-05 elapsed=28:53:26
+2026-08-08T13:14:34+00:00 event=evaluation_start task=10 episodes=20
+2026-08-08T13:20:48+00:00 event=evaluation_success task=10 episodes=20 successes=10 success_rate=0.500000 seconds=373.908
+2026-08-08T13:22:30+00:00 event=epoch task=10 epoch=41 total_epochs=50 loss=-24.37774529 lr=1.8594235e-05 elapsed=29:01:23
+2026-08-08T13:24:13+00:00 event=epoch task=10 epoch=42 total_epochs=50 loss=-24.43993907 lr=1.7005243e-05 elapsed=29:03:05
+2026-08-08T13:25:54+00:00 event=epoch task=10 epoch=43 total_epochs=50 loss=-24.49229315 lr=1.5566199e-05 elapsed=29:04:47
+2026-08-08T13:27:37+00:00 event=epoch task=10 epoch=44 total_epochs=50 loss=-24.53699305 lr=1.4282783e-05 elapsed=29:06:29
+2026-08-08T13:29:19+00:00 event=epoch task=10 epoch=45 total_epochs=50 loss=-24.56917356 lr=1.3160058e-05 elapsed=29:08:11
+2026-08-08T13:29:19+00:00 event=evaluation_start task=10 episodes=20
+2026-08-08T13:35:28+00:00 event=evaluation_success task=10 episodes=20 successes=10 success_rate=0.500000 seconds=369.739
+2026-08-08T13:37:12+00:00 event=epoch task=10 epoch=46 total_epochs=50 loss=-24.61240910 lr=1.2202457e-05 elapsed=29:16:04
+2026-08-08T13:38:55+00:00 event=epoch task=10 epoch=47 total_epochs=50 loss=-24.65329835 lr=1.1413758e-05 elapsed=29:17:47
+2026-08-08T13:40:38+00:00 event=epoch task=10 epoch=48 total_epochs=50 loss=-24.67478392 lr=1.0797074e-05 elapsed=29:19:31
+2026-08-08T13:42:21+00:00 event=epoch task=10 epoch=49 total_epochs=50 loss=-24.70767252 lr=1.0354838e-05 elapsed=29:21:13
+2026-08-08T13:44:04+00:00 event=epoch task=10 epoch=50 total_epochs=50 loss=-24.72030118 lr=1.0088797e-05 elapsed=29:22:56
+2026-08-08T13:44:04+00:00 event=evaluation_start task=10 episodes=20
+2026-08-08T13:50:16+00:00 event=evaluation_success task=10 episodes=20 successes=10 success_rate=0.500000 seconds=371.477
+2026-08-08T13:59:46+00:00 event=evaluation_start task=1 episodes=20
+2026-08-08T14:05:57+00:00 event=evaluation_success task=1 episodes=20 successes=0 success_rate=0.000000 seconds=371.796
+2026-08-08T14:05:57+00:00 event=evaluation_start task=2 episodes=20
+2026-08-08T14:12:53+00:00 event=evaluation_success task=2 episodes=20 successes=0 success_rate=0.000000 seconds=415.640
+2026-08-08T14:12:53+00:00 event=evaluation_start task=3 episodes=20
+2026-08-08T14:19:30+00:00 event=evaluation_success task=3 episodes=20 successes=0 success_rate=0.000000 seconds=396.688
+2026-08-08T14:19:30+00:00 event=evaluation_start task=4 episodes=20
+2026-08-08T14:25:53+00:00 event=evaluation_success task=4 episodes=20 successes=0 success_rate=0.000000 seconds=383.179
+2026-08-08T14:25:53+00:00 event=evaluation_start task=5 episodes=20
+2026-08-08T14:32:04+00:00 event=evaluation_success task=5 episodes=20 successes=0 success_rate=0.000000 seconds=371.276
+2026-08-08T14:32:04+00:00 event=evaluation_start task=6 episodes=20
+2026-08-08T14:38:11+00:00 event=evaluation_success task=6 episodes=20 successes=0 success_rate=0.000000 seconds=367.198
+2026-08-08T14:38:11+00:00 event=evaluation_start task=7 episodes=20
+2026-08-08T14:44:14+00:00 event=evaluation_success task=7 episodes=20 successes=0 success_rate=0.000000 seconds=362.892
+2026-08-08T14:44:14+00:00 event=evaluation_start task=8 episodes=20
+2026-08-08T14:50:29+00:00 event=evaluation_success task=8 episodes=20 successes=0 success_rate=0.000000 seconds=374.357
+2026-08-08T14:50:29+00:00 event=evaluation_start task=9 episodes=20
+2026-08-08T14:56:25+00:00 event=evaluation_success task=9 episodes=20 successes=0 success_rate=0.000000 seconds=356.763
+2026-08-08T14:56:25+00:00 event=evaluation_start task=10 episodes=20
+2026-08-08T15:02:46+00:00 event=evaluation_success task=10 episodes=20 successes=10 success_rate=0.500000 seconds=380.602
+2026-08-08T15:02:46+00:00 event=checkpoint_save task=10 path=./experiments/LIBERO_SPATIAL/Sequential/BCTransformerPolicy_seed100/run_004/result.pt
+2026-08-08T15:02:46+00:00 event=task_complete task=10 training_seconds=9285.182 evaluation_seconds=4350.377 success_rate=0.500000 elapsed_seconds=110486.651
+2026-08-08T15:02:46+00:00 event=run_complete elapsed=30:41:38
