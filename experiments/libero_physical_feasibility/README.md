@@ -12,6 +12,14 @@ python experiments/libero_physical_feasibility/scripts/generate_report.py \
   --output-dir /semin/data/repro_outputs/libero_physical_feasibility/phase_a
 ```
 
+Phase A-2 screens three box-like LIBERO-Object carriers with five paired initial
+states. It conditionally runs action-recovery strategies only when a candidate
+passes the preregistered friction-sensitivity gate:
+
+```bash
+bash experiments/libero_physical_feasibility/scripts/run_phase_a2.sh
+```
+
 The runner deliberately sets `CUDA_VISIBLE_DEVICES=""` and disables rendering.
 No specialist, domain-randomized, RL, or appearance experiment is started.
 

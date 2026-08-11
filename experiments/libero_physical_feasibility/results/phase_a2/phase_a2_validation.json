@@ -1,0 +1,10 @@
+{
+  "all_expected_trials": true,
+  "paired_seeds_complete": true,
+  "paired_initial_states_identical": true,
+  "table_friction_fixed_0_95": true,
+  "friction_multiplier_applied": true,
+  "no_nan_or_inf": true,
+  "metric_units_declared": true,
+  "summary_matches_raw": true
+}

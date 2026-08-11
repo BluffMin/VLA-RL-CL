@@ -1,0 +1,47 @@
+{
+  "experiment": "libero_physical_feasibility_phase_a2",
+  "benchmark": "LIBERO_OBJECT",
+  "friction_multipliers": [1.0, 0.7, 0.5, 0.4, 0.2],
+  "seeds": [0, 1, 2, 3, 4],
+  "thresholds": {
+    "translation_increase_mm": 5.0,
+    "rotation_increase_rad": 0.1,
+    "lift_height_decrease_mm": 50.0,
+    "success_rate_decrease": 0.4,
+    "recovery_success_rate_increase": 0.4
+  },
+  "paths": {
+    "libero_root": "/workspace/libero_reproduction/source/LIBERO",
+    "libero_config": "/workspace/libero_reproduction/config",
+    "output_dir": "/workspace/VLA-RL-CL/experiments/libero_physical_feasibility/results/phase_a2"
+  },
+  "contact_pair": {
+    "enabled": true,
+    "support_geom": "floor",
+    "support_friction": [0.95, 0.3, 0.1],
+    "pads": ["gripper0_finger1_pad_collision", "gripper0_finger2_pad_collision"],
+    "base_sliding": 2.0,
+    "base_torsional": 0.3,
+    "base_rolling": 0.1,
+    "condim": 3,
+    "solref": [0.0055, 0.75],
+    "solimp": [0.949, 0.974, 0.001, 0.5, 2.0]
+  },
+  "candidates": [
+    {"name": "cream_cheese", "task_index": 1, "target_object": "cream_cheese_1", "target_geom_prefix": "cream_cheese_1_g", "grasp_offset_world": [-0.00825, -0.01005, 0.00179]},
+    {"name": "butter", "task_index": 6, "target_object": "butter_1", "target_geom_prefix": "butter_1_g", "grasp_offset_world": [0.00561, -0.01234, 0.00178]},
+    {"name": "milk", "task_index": 7, "target_object": "milk_1", "target_geom_prefix": "milk_1_g", "grasp_offset_world": [0.00427, -0.00210, 0.02945]}
+  ],
+  "scripted_grasp": {
+    "settle_steps": 20, "approach_steps": 50, "descend_steps": 50,
+    "close_steps": 50, "lift_steps": 100, "hold_steps": 100,
+    "approach_height": 0.15, "lift_height": 0.22,
+    "position_gain": 20.0, "lift_gain": 20.0
+  },
+  "strategies": {
+    "baseline": {},
+    "slow_lift": {"lift_steps": 200, "lift_gain": 8.0},
+    "centered_grasp": {"grasp_offset_scale_xy": 0.5},
+    "centered_slow_lift": {"grasp_offset_scale_xy": 0.5, "lift_steps": 200, "lift_gain": 8.0, "close_steps": 80}
+  }
+}

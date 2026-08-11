@@ -23,6 +23,15 @@ def _patched_model_loader(problem_class, pair_cfg, scale):
         original(instance)
         if not pair_cfg["enabled"]:
             return
+        # LIBERO-Object uses a floor geom whose nominal sliding friction is
+        # 1.0, unlike the 0.95 table in Phase A. Fix only the named support
+        # surface so object-support contact remains the preregistered control.
+        support_name = pair_cfg.get("support_geom")
+        if support_name and "support_friction" in pair_cfg:
+            support = instance.model.worldbody.find(f".//geom[@name='{support_name}']")
+            if support is None:
+                raise RuntimeError(f"No support geom named {support_name}")
+            support.set("friction", " ".join(str(v) for v in pair_cfg["support_friction"]))
         geom_prefix = pair_cfg["target_geom_prefix"]
         geom_names = sorted(
             geom.get("name")
