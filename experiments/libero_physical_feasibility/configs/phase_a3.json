@@ -1,0 +1,61 @@
+{
+  "experiment": "libero_physical_feasibility_phase_a3",
+  "benchmark": "LIBERO_OBJECT",
+  "carrier_selection_source": "results/phase_a2/phase_a2_candidate_summary.csv",
+  "carrier": {
+    "name": "milk",
+    "task_index": 7,
+    "target_object": "milk_1",
+    "target_geom_prefix": "milk_1_g",
+    "grasp_offset_world": [0.00427, -0.00210, 0.02945]
+  },
+  "seeds": [0, 1, 2, 3, 4],
+  "gripper_commands": [-1.0, 0.0, 0.25, 0.5, 1.0],
+  "command_authority_thresholds": {
+    "positive_command_finger_separation_range_mm": 1.0,
+    "positive_command_contact_force_range_N": 1.0,
+    "positive_command_actuator_force_range_N": 1.0
+  },
+  "mass_multipliers": [1.0, 1.5, 2.0, 3.0],
+  "mass_sensitivity_thresholds": {
+    "success_rate_decrease": 0.4,
+    "lift_height_decrease_mm": 50.0,
+    "tracking_error_increase_mm": 5.0,
+    "relative_translation_increase_mm": 5.0
+  },
+  "paths": {
+    "libero_root": "/workspace/libero_reproduction/source/LIBERO",
+    "libero_config": "/workspace/libero_reproduction/config",
+    "output_dir": "/workspace/VLA-RL-CL/experiments/libero_physical_feasibility/results/phase_a3"
+  },
+  "contact_pair": {
+    "enabled": true,
+    "support_geom": "floor",
+    "support_friction": [0.95, 0.3, 0.1],
+    "pads": ["gripper0_finger1_pad_collision", "gripper0_finger2_pad_collision"],
+    "base_sliding": 2.0,
+    "base_torsional": 0.3,
+    "base_rolling": 0.1,
+    "condim": 3,
+    "solref": [0.0055, 0.75],
+    "solimp": [0.949, 0.974, 0.001, 0.5, 2.0]
+  },
+  "scripted_grasp": {
+    "settle_steps": 20,
+    "approach_steps": 50,
+    "descend_steps": 50,
+    "close_steps": 50,
+    "lift_steps": 100,
+    "hold_steps": 100,
+    "approach_height": 0.15,
+    "lift_height": 0.22,
+    "position_gain": 20.0,
+    "close_command": 1.0
+  },
+  "mass_motion_strategies": {
+    "baseline_lift": {"lift_steps": 100, "lift_gain": 20.0},
+    "slow_lift": {"lift_steps": 200, "lift_gain": 8.0},
+    "slow_acceleration_lift": {"lift_steps": 240, "lift_gain": 4.0},
+    "dwell_then_slow_lift": {"pre_lift_dwell_steps": 50, "lift_steps": 200, "lift_gain": 8.0}
+  }
+}

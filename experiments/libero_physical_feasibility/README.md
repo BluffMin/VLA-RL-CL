@@ -20,6 +20,13 @@ passes the preregistered friction-sensitivity gate:
 bash experiments/libero_physical_feasibility/scripts/run_phase_a2.sh
 ```
 
+Phase A-3 audits controller and gripper authority, then conditionally tests
+friction × grip or a mass/inertia × motion fallback:
+
+```bash
+bash experiments/libero_physical_feasibility/scripts/run_phase_a3.sh
+```
+
 The runner deliberately sets `CUDA_VISIBLE_DEVICES=""` and disables rendering.
 No specialist, domain-randomized, RL, or appearance experiment is started.
 

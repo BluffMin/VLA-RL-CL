@@ -1,0 +1,15 @@
+{
+  "gripper_sweep_expected_trials": true,
+  "mass_screening_expected_trials": true,
+  "paired_seed_completeness": true,
+  "initial_state_paired_equality": true,
+  "no_nan_or_inf": true,
+  "units_consistent": true,
+  "nominal_friction_actual": true,
+  "floor_friction_0_95": true,
+  "mass_and_inertia_scaled": true,
+  "summary_recomputed_from_raw": true,
+  "report_matches_summary": true,
+  "gpu_not_visible": true,
+  "policy_or_checkpoint_not_loaded": true
+}

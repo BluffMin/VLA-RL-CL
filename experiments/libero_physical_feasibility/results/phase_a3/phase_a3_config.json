@@ -1,0 +1,158 @@
+{
+  "experiment": "libero_physical_feasibility_phase_a3",
+  "benchmark": "LIBERO_OBJECT",
+  "carrier_selection_source": "results/phase_a2/phase_a2_candidate_summary.csv",
+  "carrier": {
+    "name": "milk",
+    "task_index": 7,
+    "target_object": "milk_1",
+    "target_geom_prefix": "milk_1_g",
+    "grasp_offset_world": [
+      0.00427,
+      -0.0021,
+      0.02945
+    ]
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "gripper_commands": [
+    -1.0,
+    0.0,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "command_authority_thresholds": {
+    "positive_command_finger_separation_range_mm": 1.0,
+    "positive_command_contact_force_range_N": 1.0,
+    "positive_command_actuator_force_range_N": 1.0
+  },
+  "mass_multipliers": [
+    1.0,
+    1.5,
+    2.0,
+    3.0
+  ],
+  "mass_sensitivity_thresholds": {
+    "success_rate_decrease": 0.4,
+    "lift_height_decrease_mm": 50.0,
+    "tracking_error_increase_mm": 5.0,
+    "relative_translation_increase_mm": 5.0
+  },
+  "paths": {
+    "libero_root": "/workspace/libero_reproduction/source/LIBERO",
+    "libero_config": "/workspace/libero_reproduction/config",
+    "output_dir": "/workspace/VLA-RL-CL/experiments/libero_physical_feasibility/results/phase_a3"
+  },
+  "contact_pair": {
+    "enabled": true,
+    "support_geom": "floor",
+    "support_friction": [
+      0.95,
+      0.3,
+      0.1
+    ],
+    "pads": [
+      "gripper0_finger1_pad_collision",
+      "gripper0_finger2_pad_collision"
+    ],
+    "base_sliding": 2.0,
+    "base_torsional": 0.3,
+    "base_rolling": 0.1,
+    "condim": 3,
+    "solref": [
+      0.0055,
+      0.75
+    ],
+    "solimp": [
+      0.949,
+      0.974,
+      0.001,
+      0.5,
+      2.0
+    ]
+  },
+  "scripted_grasp": {
+    "settle_steps": 20,
+    "approach_steps": 50,
+    "descend_steps": 50,
+    "close_steps": 50,
+    "lift_steps": 100,
+    "hold_steps": 100,
+    "approach_height": 0.15,
+    "lift_height": 0.22,
+    "position_gain": 20.0,
+    "close_command": 1.0
+  },
+  "mass_motion_strategies": {
+    "baseline_lift": {
+      "lift_steps": 100,
+      "lift_gain": 20.0
+    },
+    "slow_lift": {
+      "lift_steps": 200,
+      "lift_gain": 8.0
+    },
+    "slow_acceleration_lift": {
+      "lift_steps": 240,
+      "lift_gain": 4.0
+    },
+    "dwell_then_slow_lift": {
+      "pre_lift_dwell_steps": 50,
+      "lift_steps": 200,
+      "lift_gain": 8.0
+    }
+  },
+  "runtime": {
+    "timestamp_utc": "2026-08-11T07:55:07+00:00",
+    "device": "cpu",
+    "cuda_visible_devices": "",
+    "torch_cuda_available": false,
+    "git_commit": "8e533e8b5c48f962541a9f8c996a5a1107aedb4e",
+    "git_dirty": true,
+    "policy_or_checkpoint_loaded": false
+  },
+  "task": {
+    "index": 7,
+    "language": "pick up the milk and place it in the basket",
+    "bddl": "/workspace/libero_reproduction/source/LIBERO/libero/libero/bddl_files/libero_object/pick_up_the_milk_and_place_it_in_the_basket.bddl"
+  },
+  "carrier_selection": {
+    "selected": "milk",
+    "phase_a2_side_contact_ratio": 1.0,
+    "phase_a2_edge_hook_risk_ratio": 0.0
+  },
+  "friction_grip": {
+    "status": "SKIPPED",
+    "reason": "binary-direction gripper discards positive command magnitude; no honest weak/default/strong grip-force strategies"
+  },
+  "mass_motion": {
+    "status": "SKIPPED",
+    "reason": "no mass multiplier through 3.0 met preregistered sensitivity thresholds"
+  },
+  "command_authority": "FAIL",
+  "selected_mass_multiplier": null,
+  "mass_motion_verdict": "NOT RUN",
+  "negative_result_class": "N1 + N2 + N4 (NO ACTION AUTHORITY + NO PHYSICAL SENSITIVITY + CONTROLLER SATURATION)",
+  "final_verdict": "NO-GO",
+  "validation": {
+    "gripper_sweep_expected_trials": true,
+    "mass_screening_expected_trials": true,
+    "paired_seed_completeness": true,
+    "initial_state_paired_equality": true,
+    "no_nan_or_inf": true,
+    "units_consistent": true,
+    "nominal_friction_actual": true,
+    "floor_friction_0_95": true,
+    "mass_and_inertia_scaled": true,
+    "summary_recomputed_from_raw": true,
+    "report_matches_summary": true,
+    "gpu_not_visible": true,
+    "policy_or_checkpoint_not_loaded": true
+  }
+}
